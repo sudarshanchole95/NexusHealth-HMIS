@@ -1,0 +1,122 @@
+START,STOP,PATIENT,ENCOUNTER,CODE,SYSTEM,DESCRIPTION,TYPE,CATEGORY,REACTION1,DESCRIPTION1,SEVERITY1,REACTION2,DESCRIPTION2,SEVERITY2
+1994-01-20,,c1504652-4028-4587-26ab-5932f80bbde4,c1504652-4028-4587-3d73-4df698a176f2,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1994-01-20,,c1504652-4028-4587-26ab-5932f80bbde4,c1504652-4028-4587-3d73-4df698a176f2,84489001,SNOMED-CT,Mold (organism),allergy,environment,,,,,,
+1994-01-20,,c1504652-4028-4587-26ab-5932f80bbde4,c1504652-4028-4587-3d73-4df698a176f2,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+1994-01-20,,c1504652-4028-4587-26ab-5932f80bbde4,c1504652-4028-4587-3d73-4df698a176f2,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,247472004,Wheal (finding),MILD,271807003,Eruption of skin (disorder),MILD
+1994-01-20,,c1504652-4028-4587-26ab-5932f80bbde4,c1504652-4028-4587-3d73-4df698a176f2,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1994-01-20,,c1504652-4028-4587-26ab-5932f80bbde4,c1504652-4028-4587-3d73-4df698a176f2,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1994-01-20,,c1504652-4028-4587-26ab-5932f80bbde4,c1504652-4028-4587-3d73-4df698a176f2,7984,RxNorm,Penicillin V,allergy,medication,,,,,,
+1994-01-20,,c1504652-4028-4587-26ab-5932f80bbde4,c1504652-4028-4587-3d73-4df698a176f2,3718001,SNOMED-CT,Cow's milk (substance),allergy,food,247472004,Wheal (finding),MILD,,,
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,84489001,SNOMED-CT,Mold (organism),allergy,environment,76067001,Sneezing (finding),MILD,267101005,Nasal discharge present (situation),MILD
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,49727002,Cough (finding),MODERATE,267036007,Dyspnea (finding),MILD
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,1191,RxNorm,Aspirin,allergy,medication,,,,,,
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,3718001,SNOMED-CT,Cow's milk (substance),allergy,food,247472004,Wheal (finding),MILD,,,
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,412071004,SNOMED-CT,Wheat (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,,,
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,735029006,SNOMED-CT,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,247472004,Wheal (finding),MILD
+1977-04-13,,c54b67a8-7a64-cdda-8650-14800c98437f,c54b67a8-7a64-cdda-c9e3-1a987cfddcb3,735971005,SNOMED-CT,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,271807003,Eruption of skin (disorder),MILD
+1995-04-17,,32bb08ec-4a9e-3a87-4bce-a422642dca8d,32bb08ec-4a9e-3a87-8373-48b682b45538,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1995-04-17,,32bb08ec-4a9e-3a87-4bce-a422642dca8d,32bb08ec-4a9e-3a87-8373-48b682b45538,29046,RxNorm,Lisinopril,intolerance,medication,,,,,,
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,84489001,SNOMED-CT,Mold (organism),allergy,environment,,,,,,
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,49727002,Cough (finding),MODERATE
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,25037,RxNorm,cefdinir,allergy,medication,402387002,Allergic angioedema (disorder),MODERATE,,,
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,735029006,SNOMED-CT,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,247472004,Wheal (finding),MILD
+2004-05-31,,27b44223-013d-665f-87af-3097de719414,27b44223-013d-665f-07e4-6bd23560e838,735971005,SNOMED-CT,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,271807003,Eruption of skin (disorder),MILD
+2013-11-03,,f7ef59c5-ac7b-5b09-ab9e-59aecf5010af,f7ef59c5-ac7b-5b09-8e4f-0a5d045bb592,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+2013-11-03,,f7ef59c5-ac7b-5b09-ab9e-59aecf5010af,f7ef59c5-ac7b-5b09-8e4f-0a5d045bb592,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,49727002,Cough (finding),MODERATE,878820003,Rhinoconjunctivitis (disorder),MODERATE
+1953-05-05,,489d1ace-8e88-043b-4b47-954f210837e8,489d1ace-8e88-043b-efd5-fe5b5c3ab842,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,84489001,SNOMED-CT,Mold (organism),allergy,environment,,,,,,
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,271807003,Eruption of skin (disorder),MILD,267036007,Dyspnea (finding),MILD
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,1191,RxNorm,Aspirin,allergy,medication,,,,,,
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,102263004,SNOMED-CT,Eggs (edible) (substance),allergy,food,247472004,Wheal (finding),MODERATE,,,
+1995-08-26,,cd356ff4-e7e5-9c79-a78e-a3e3254a3c43,cd356ff4-e7e5-9c79-15f2-2beb17725f44,442571000124108,SNOMED-CT,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,267036007,Dyspnea (finding),MODERATE
+1958-12-11,,b86da022-c864-0ba6-d72b-0f3bdb4687b5,b86da022-c864-0ba6-4ce8-2f8da679b5df,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1958-12-11,,b86da022-c864-0ba6-d72b-0f3bdb4687b5,b86da022-c864-0ba6-4ce8-2f8da679b5df,84489001,SNOMED-CT,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,267101005,Nasal discharge present (situation),MILD
+1958-12-11,,b86da022-c864-0ba6-d72b-0f3bdb4687b5,b86da022-c864-0ba6-4ce8-2f8da679b5df,10831,RxNorm,Sulfamethoxazole / Trimethoprim,allergy,medication,247472004,Wheal (finding),MODERATE,271807003,Eruption of skin (disorder),MODERATE
+1958-12-11,,b86da022-c864-0ba6-d72b-0f3bdb4687b5,b86da022-c864-0ba6-4ce8-2f8da679b5df,3718001,SNOMED-CT,Cow's milk (substance),allergy,food,62315008,Diarrhea (finding),MILD,247472004,Wheal (finding),MILD
+1958-12-11,,b86da022-c864-0ba6-d72b-0f3bdb4687b5,b86da022-c864-0ba6-4ce8-2f8da679b5df,412071004,SNOMED-CT,Wheat (substance),allergy,food,62315008,Diarrhea (finding),MODERATE,271807003,Eruption of skin (disorder),MODERATE
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1979-12-18,,838f4d2f-aef3-a99a-538e-61b84ee3f6e1,838f4d2f-aef3-a99a-1141-c817862c2417,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1979-12-18,,838f4d2f-aef3-a99a-538e-61b84ee3f6e1,838f4d2f-aef3-a99a-1141-c817862c2417,84489001,SNOMED-CT,Mold (organism),allergy,environment,,,,,,
+1979-12-18,,838f4d2f-aef3-a99a-538e-61b84ee3f6e1,838f4d2f-aef3-a99a-1141-c817862c2417,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,111088007,SNOMED-CT,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,878820003,Rhinoconjunctivitis (disorder),MILD
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,84489001,SNOMED-CT,Mold (organism),allergy,environment,,,,,,
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,,,
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,102263004,SNOMED-CT,Eggs (edible) (substance),allergy,food,,,,,,
+1986-10-20,,a7c4d406-03f7-9c53-3493-0e2d79bb7d07,a7c4d406-03f7-9c53-7e52-b77a4c1dfdb4,762952008,SNOMED-CT,Peanut (substance),allergy,food,247472004,Wheal (finding),MODERATE,267036007,Dyspnea (finding),MILD
+1979-12-18,,838f4d2f-aef3-a99a-538e-61b84ee3f6e1,838f4d2f-aef3-a99a-1141-c817862c2417,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,49727002,Cough (finding),MODERATE,878820003,Rhinoconjunctivitis (disorder),MODERATE
+1979-12-18,,838f4d2f-aef3-a99a-538e-61b84ee3f6e1,838f4d2f-aef3-a99a-1141-c817862c2417,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1979-12-18,,838f4d2f-aef3-a99a-538e-61b84ee3f6e1,838f4d2f-aef3-a99a-1141-c817862c2417,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1979-12-18,,838f4d2f-aef3-a99a-538e-61b84ee3f6e1,838f4d2f-aef3-a99a-1141-c817862c2417,102263004,SNOMED-CT,Eggs (edible) (substance),allergy,food,,,,,,
+1979-12-18,,838f4d2f-aef3-a99a-538e-61b84ee3f6e1,838f4d2f-aef3-a99a-1141-c817862c2417,735971005,SNOMED-CT,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,271807003,Eruption of skin (disorder),MILD
+2005-06-13,,5ab2c821-4068-bf92-230e-5cc743a4e21f,5ab2c821-4068-bf92-ed27-cdb52e37fef1,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1970-01-29,,acf1f44a-ab86-3283-2297-ff2b34667466,acf1f44a-ab86-3283-b038-db5f8d76b24b,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1970-01-29,,acf1f44a-ab86-3283-2297-ff2b34667466,acf1f44a-ab86-3283-b038-db5f8d76b24b,111088007,SNOMED-CT,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,,,
+1970-01-29,,acf1f44a-ab86-3283-2297-ff2b34667466,acf1f44a-ab86-3283-b038-db5f8d76b24b,1191,RxNorm,Aspirin,allergy,medication,,,,,,
+1970-01-29,,acf1f44a-ab86-3283-2297-ff2b34667466,acf1f44a-ab86-3283-b038-db5f8d76b24b,7984,RxNorm,Penicillin V,allergy,medication,39579001,Anaphylaxis (disorder),SEVERE,,,
+1970-01-29,,acf1f44a-ab86-3283-2297-ff2b34667466,acf1f44a-ab86-3283-b038-db5f8d76b24b,102263004,SNOMED-CT,Eggs (edible) (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,247472004,Wheal (finding),MODERATE
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,84489001,SNOMED-CT,Mold (organism),allergy,environment,,,,,,
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,,,,,,
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,3718001,SNOMED-CT,Cow's milk (substance),allergy,food,247472004,Wheal (finding),MILD,,,
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,412071004,SNOMED-CT,Wheat (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,,,
+1986-02-16,,1db7d1ea-e241-34d8-db0b-f0b8c45111f3,1db7d1ea-e241-34d8-5da5-285b64bd8601,735971005,SNOMED-CT,Fish (substance),allergy,food,300359004,Finding of vomiting (finding),MILD,271807003,Eruption of skin (disorder),MILD
+1978-07-26,,51753e55-0dde-ebaa-096c-e340681b2d31,51753e55-0dde-ebaa-93e1-cb23419c1796,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1978-07-26,,51753e55-0dde-ebaa-096c-e340681b2d31,51753e55-0dde-ebaa-93e1-cb23419c1796,29046,RxNorm,Lisinopril,intolerance,medication,,,,,,
+2020-01-12,,5a4f964b-4730-1f1f-106c-bc2e993e08cb,5a4f964b-4730-1f1f-0d4f-636db0ad93b7,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,111088007,SNOMED-CT,Latex (substance),allergy,environment,,,,,,
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,84489001,SNOMED-CT,Mold (organism),allergy,environment,76067001,Sneezing (finding),MILD,56018004,Wheezing (finding),MILD
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,,,
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,1191,RxNorm,Aspirin,allergy,medication,,,,,,
+1969-08-13,,7c7bc277-5401-eeae-c8a7-4b94bd354b07,7c7bc277-5401-eeae-0e3f-ba872681b421,762952008,SNOMED-CT,Peanut (substance),allergy,food,247472004,Wheal (finding),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+2016-03-29,,47fd0875-e5a4-e9dc-61be-fe3a36839625,47fd0875-e5a4-e9dc-ba0e-7bb96f94f3a3,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+2016-03-29,,47fd0875-e5a4-e9dc-61be-fe3a36839625,47fd0875-e5a4-e9dc-ba0e-7bb96f94f3a3,29046,RxNorm,Lisinopril,intolerance,medication,,,,,,
+2017-12-16,,d1ce50a6-925b-6756-1115-1b3b61c37eea,d1ce50a6-925b-6756-2dcd-8d8a2d10f6c5,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+2017-12-16,,d1ce50a6-925b-6756-1115-1b3b61c37eea,d1ce50a6-925b-6756-2dcd-8d8a2d10f6c5,84489001,SNOMED-CT,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,,,
+2017-12-16,,d1ce50a6-925b-6756-1115-1b3b61c37eea,d1ce50a6-925b-6756-2dcd-8d8a2d10f6c5,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+2017-12-16,,d1ce50a6-925b-6756-1115-1b3b61c37eea,d1ce50a6-925b-6756-2dcd-8d8a2d10f6c5,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,271807003,Eruption of skin (disorder),MILD
+2017-12-16,,d1ce50a6-925b-6756-1115-1b3b61c37eea,d1ce50a6-925b-6756-2dcd-8d8a2d10f6c5,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+2017-12-16,,d1ce50a6-925b-6756-1115-1b3b61c37eea,d1ce50a6-925b-6756-2dcd-8d8a2d10f6c5,412071004,SNOMED-CT,Wheat (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,,,
+2023-11-06,,aa1828e8-e93a-b2b9-dbed-2917e6364d35,aa1828e8-e93a-b2b9-5407-347f303fc6f1,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+2023-11-06,,aa1828e8-e93a-b2b9-dbed-2917e6364d35,aa1828e8-e93a-b2b9-5407-347f303fc6f1,84489001,SNOMED-CT,Mold (organism),allergy,environment,76067001,Sneezing (finding),MILD,,,
+2023-11-06,,aa1828e8-e93a-b2b9-dbed-2917e6364d35,aa1828e8-e93a-b2b9-5407-347f303fc6f1,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+2023-11-06,,aa1828e8-e93a-b2b9-dbed-2917e6364d35,aa1828e8-e93a-b2b9-5407-347f303fc6f1,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,49727002,Cough (finding),MODERATE,878820003,Rhinoconjunctivitis (disorder),MODERATE
+2023-11-06,,aa1828e8-e93a-b2b9-dbed-2917e6364d35,aa1828e8-e93a-b2b9-5407-347f303fc6f1,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+2023-11-06,,aa1828e8-e93a-b2b9-dbed-2917e6364d35,aa1828e8-e93a-b2b9-5407-347f303fc6f1,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+2023-11-06,,aa1828e8-e93a-b2b9-dbed-2917e6364d35,aa1828e8-e93a-b2b9-5407-347f303fc6f1,1191,RxNorm,Aspirin,allergy,medication,,,,,,
+2023-11-06,,aa1828e8-e93a-b2b9-dbed-2917e6364d35,aa1828e8-e93a-b2b9-5407-347f303fc6f1,3718001,SNOMED-CT,Cow's milk (substance),allergy,food,,,,,,
+1982-08-01,,bd84f739-d756-cc9b-0b61-a7cbfd3bdf3c,bd84f739-d756-cc9b-6475-30b5c10d14b5,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1982-08-01,,bd84f739-d756-cc9b-0b61-a7cbfd3bdf3c,bd84f739-d756-cc9b-6475-30b5c10d14b5,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,,,
+1982-08-01,,bd84f739-d756-cc9b-0b61-a7cbfd3bdf3c,bd84f739-d756-cc9b-6475-30b5c10d14b5,442571000124108,SNOMED-CT,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+1972-08-15,,62a843a3-1151-4958-0a1c-058831a55724,62a843a3-1151-4958-ee16-fad0dc695238,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1972-08-15,,62a843a3-1151-4958-0a1c-058831a55724,62a843a3-1151-4958-ee16-fad0dc695238,412071004,SNOMED-CT,Wheat (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+1970-12-16,,1b570df7-0874-19c3-29c2-f28f0414eaf9,1b570df7-0874-19c3-c906-b6593c3cce61,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1970-12-16,,1b570df7-0874-19c3-29c2-f28f0414eaf9,1b570df7-0874-19c3-c906-b6593c3cce61,84489001,SNOMED-CT,Mold (organism),allergy,environment,76067001,Sneezing (finding),MILD,,,
+1970-12-16,,1b570df7-0874-19c3-29c2-f28f0414eaf9,1b570df7-0874-19c3-c906-b6593c3cce61,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+1970-12-16,,1b570df7-0874-19c3-29c2-f28f0414eaf9,1b570df7-0874-19c3-c906-b6593c3cce61,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,,,,,,
+1970-12-16,,1b570df7-0874-19c3-29c2-f28f0414eaf9,1b570df7-0874-19c3-c906-b6593c3cce61,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1970-12-16,,1b570df7-0874-19c3-29c2-f28f0414eaf9,1b570df7-0874-19c3-c906-b6593c3cce61,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1970-12-16,,1b570df7-0874-19c3-29c2-f28f0414eaf9,1b570df7-0874-19c3-c906-b6593c3cce61,442571000124108,SNOMED-CT,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+1982-06-18,,e29fe861-9f8e-86ee-0c8c-f4693295c0c9,e29fe861-9f8e-86ee-d4f5-2ada043207e6,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1982-06-18,,e29fe861-9f8e-86ee-0c8c-f4693295c0c9,e29fe861-9f8e-86ee-d4f5-2ada043207e6,1191,RxNorm,Aspirin,allergy,medication,,,,,,

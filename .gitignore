@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+
+Rawdata/*.parquet
+.env
+**/.env
+__pycache__/
+*.pyc
+*.parquet
