@@ -8,3 +8,4 @@ Rawdata/*.parquet
 __pycache__/
 *.pyc
 *.parquet
+Rawdata/
