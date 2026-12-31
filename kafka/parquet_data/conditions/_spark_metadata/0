@@ -1,0 +1,4 @@
+v1
+{"path":"file:///C:/Users/jagdi/OneDrive/Documents/Desktop/NexuxHealth/kafka/parquet_data/conditions/part-00000-8e0543ef-da9c-4d8e-97f1-021d47ccc374-c000.snappy.parquet","size":153569,"isDir":false,"modificationTime":1789626780365,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/jagdi/OneDrive/Documents/Desktop/NexuxHealth/kafka/parquet_data/conditions/part-00001-cbbf73cb-be65-49a9-ab9d-5adc3e6e6585-c000.snappy.parquet","size":164790,"isDir":false,"modificationTime":1789626780675,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///C:/Users/jagdi/OneDrive/Documents/Desktop/NexuxHealth/kafka/parquet_data/conditions/part-00002-e8f5d7a8-49c3-45dd-ab03-3cde36fbf894-c000.snappy.parquet","size":155137,"isDir":false,"modificationTime":1789626780672,"blockReplication":1,"blockSize":33554432,"action":"add"}

@@ -1,0 +1,1029 @@
+2026-09-17 03:52:05,388 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 03:52:05,388 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 03:52:05,403 - INFO - <KafkaTCPTransport [::1:9092<-54380]>: connected to <socket.socket fd=992, family=23, type=1, proto=0, laddr=('::1', 54380, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 03:52:05,506 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-54380] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 03:52:05,506 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-54380] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 03:52:05,513 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 03:52:05,514 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 03:52:05,514 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 03:52:05,514 - INFO - <KafkaTCPTransport [::1:9092<-54380]>: Closing transport
+2026-09-17 03:52:05,514 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 03:52:05,515 - INFO - Starting metadata refresh loop
+2026-09-17 03:52:05,515 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 03:52:05,516 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 03:52:05,516 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 03:52:05,516 - INFO - Patient producer started
+2026-09-17 03:52:05,518 - INFO - <KafkaTCPTransport [::1:9092<-54381]>: connected to <socket.socket fd=1004, family=23, type=1, proto=0, laddr=('::1', 54381, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 03:52:05,537 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-54381] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 03:52:05,955 - INFO - ProducerId set to 0 with epoch 0
+2026-09-17 03:52:08,163 - INFO - Records fetched from RDS: 10
+2026-09-17 03:52:08,169 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 03:52:08,317 - INFO - Messages sent to Kafka: 10
+2026-09-17 03:52:08,318 - INFO - Patient producer completed successfully
+2026-09-17 03:52:08,319 - INFO - <KafkaTCPTransport [::1:9092<-54381]>: Closing transport
+2026-09-17 03:52:08,320 - INFO - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 03:52:08,320 - INFO - Stopping metadata refresh loop
+2026-09-17 03:58:16,079 - INFO - ========================================
+2026-09-17 03:58:16,080 - INFO - Patient producer started
+2026-09-17 03:58:16,080 - INFO - Last checkpoint: None
+2026-09-17 03:58:17,743 - INFO - Connected to RDS successfully
+2026-09-17 03:58:50,656 - INFO - Records fetched from RDS: 229775
+2026-09-17 03:58:50,683 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 03:58:50,683 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 03:58:50,703 - INFO - <KafkaTCPTransport [::1:9092<-55901]>: connected to <socket.socket fd=1408, family=23, type=1, proto=0, laddr=('::1', 55901, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 03:58:50,785 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-55901] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 03:58:50,785 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-55901] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 03:58:50,797 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 03:58:50,798 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 03:58:50,798 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 03:58:50,798 - INFO - <KafkaTCPTransport [::1:9092<-55901]>: Closing transport
+2026-09-17 03:58:50,799 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 03:58:50,799 - INFO - Starting metadata refresh loop
+2026-09-17 03:58:50,800 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 03:58:50,804 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 03:58:50,805 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 03:58:50,804 - INFO - Kafka producer connected successfully
+2026-09-17 03:58:50,807 - INFO - <KafkaTCPTransport [::1:9092<-55902]>: connected to <socket.socket fd=1424, family=23, type=1, proto=0, laddr=('::1', 55902, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 03:58:50,813 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-55902] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 03:58:50,820 - INFO - ProducerId set to 1 with epoch 0
+2026-09-17 03:58:50,908 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 04:03:50,911 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 04:05:28,301 - INFO - Messages successfully sent to Kafka: 229775
+2026-09-17 04:05:28,306 - INFO - Checkpoint saved: 2026-09-16T21:53:04.084638
+2026-09-17 04:05:28,306 - INFO - Patient producer completed successfully
+2026-09-17 04:05:28,306 - INFO - ========================================
+2026-09-17 04:05:28,307 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-09-17 04:05:28,308 - INFO - <KafkaTCPTransport [::1:9092<-55902]>: Closing transport
+2026-09-17 04:05:28,309 - INFO - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:05:28,310 - INFO - Stopping metadata refresh loop
+2026-09-17 04:05:28,713 - INFO - Resources closed
+2026-09-17 04:07:27,544 - INFO - ========================================
+2026-09-17 04:07:27,544 - INFO - Patient producer started
+2026-09-17 04:07:27,558 - INFO - Last checkpoint: 2026-09-16T21:53:04.084638
+2026-09-17 04:07:29,148 - INFO - Connected to RDS successfully
+2026-09-17 04:07:30,010 - INFO - Records fetched from RDS: 0
+2026-09-17 04:07:30,010 - INFO - No new or updated patient records found
+2026-09-17 04:07:30,011 - INFO - Resources closed
+2026-09-17 04:09:33,635 - INFO - ========================================
+2026-09-17 04:09:33,635 - INFO - Encounter producer started
+2026-09-17 04:09:33,636 - INFO - Last encounters checkpoint: None
+2026-09-17 04:09:35,286 - INFO - Connected to RDS successfully
+2026-09-17 04:09:37,134 - INFO - Records fetched from RDS: 5000
+2026-09-17 04:09:37,140 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 04:09:37,140 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 04:09:37,150 - INFO - <KafkaTCPTransport [::1:9092<-62008]>: connected to <socket.socket fd=1004, family=23, type=1, proto=0, laddr=('::1', 62008, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:09:37,184 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-62008] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 04:09:37,184 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-62008] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:09:37,190 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:09:37,191 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:09:37,191 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 04:09:37,191 - INFO - <KafkaTCPTransport [::1:9092<-62008]>: Closing transport
+2026-09-17 04:09:37,192 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:09:37,192 - INFO - Starting metadata refresh loop
+2026-09-17 04:09:37,193 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 04:09:37,194 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 04:09:37,194 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 04:09:37,194 - INFO - Kafka producer connected successfully
+2026-09-17 04:09:37,196 - INFO - <KafkaTCPTransport [::1:9092<-62009]>: connected to <socket.socket fd=1016, family=23, type=1, proto=0, laddr=('::1', 62009, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:09:37,204 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-62009] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:09:37,217 - INFO - ProducerId set to 2 with epoch 0
+2026-09-17 04:09:37,304 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 04:09:46,911 - INFO - Messages successfully sent to Kafka: 5000
+2026-09-17 04:09:46,912 - INFO - Encounters checkpoint saved: 2026-07-31T11:30:07.078259
+2026-09-17 04:09:46,912 - INFO - Encounter producer completed successfully
+2026-09-17 04:09:46,913 - INFO - ========================================
+2026-09-17 04:09:46,913 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-09-17 04:09:46,913 - INFO - <KafkaTCPTransport [::1:9092<-62009]>: Closing transport
+2026-09-17 04:09:46,914 - INFO - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:09:46,914 - INFO - Stopping metadata refresh loop
+2026-09-17 04:09:46,916 - INFO - Encounter producer resources closed
+2026-09-17 04:11:08,057 - INFO - ========================================
+2026-09-17 04:11:08,058 - INFO - Condition producer started
+2026-09-17 04:11:08,058 - INFO - Last conditions checkpoint: None
+2026-09-17 04:11:09,485 - INFO - Connected to RDS successfully
+2026-09-17 04:16:53,093 - INFO - ========================================
+2026-09-17 04:16:53,093 - INFO - Condition producer started
+2026-09-17 04:16:53,093 - INFO - Last conditions checkpoint: None
+2026-09-17 04:16:54,999 - INFO - Connected to RDS successfully
+2026-09-17 04:16:55,005 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 04:16:55,005 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 04:16:55,015 - INFO - <KafkaTCPTransport [::1:9092<-53361]>: connected to <socket.socket fd=984, family=23, type=1, proto=0, laddr=('::1', 53361, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:16:55,044 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-53361] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 04:16:55,044 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-53361] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:16:55,050 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:16:55,051 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:16:55,051 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 04:16:55,051 - INFO - <KafkaTCPTransport [::1:9092<-53361]>: Closing transport
+2026-09-17 04:16:55,052 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:16:55,052 - INFO - Starting metadata refresh loop
+2026-09-17 04:16:55,052 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 04:16:55,053 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 04:16:55,054 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 04:16:55,054 - INFO - Kafka producer connected successfully
+2026-09-17 04:16:55,056 - INFO - <KafkaTCPTransport [::1:9092<-53362]>: connected to <socket.socket fd=1016, family=23, type=1, proto=0, laddr=('::1', 53362, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:16:55,064 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-53362] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:16:55,072 - INFO - ProducerId set to 3 with epoch 0
+2026-09-17 04:17:08,046 - INFO - Batch 1 fetched: 5000 records
+2026-09-17 04:17:08,050 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 04:17:17,387 - INFO - Checkpoint saved: 2026-07-31T16:45:13.653229
+2026-09-17 04:17:17,387 - INFO - Batch 1 completed | Batch messages: 5000 | Total messages: 5000
+2026-09-17 04:17:28,764 - INFO - No more condition records found
+2026-09-17 04:17:28,765 - INFO - Condition producer completed successfully | Total messages sent: 5000
+2026-09-17 04:17:28,765 - INFO - ========================================
+2026-09-17 04:17:28,767 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-09-17 04:17:28,768 - INFO - <KafkaTCPTransport [::1:9092<-53362]>: Closing transport
+2026-09-17 04:17:28,768 - INFO - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:17:28,769 - INFO - Stopping metadata refresh loop
+2026-09-17 04:17:28,771 - INFO - Condition producer resources closed
+2026-09-17 04:19:49,441 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 04:19:49,441 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 04:19:49,454 - INFO - <KafkaTCPTransport [::1:9092<-56665]>: connected to <socket.socket fd=640, family=23, type=1, proto=0, laddr=('::1', 56665, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:19:49,460 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-56665] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 04:19:49,461 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-56665] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:19:49,467 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:19:49,468 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:19:49,468 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 04:19:49,468 - INFO - <KafkaTCPTransport [::1:9092<-56665]>: Closing transport
+2026-09-17 04:19:49,468 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:19:49,468 - INFO - Starting metadata refresh loop
+2026-09-17 04:19:49,469 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 04:19:49,469 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 04:19:49,469 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 04:19:49,469 - INFO - ========================================
+2026-09-17 04:19:49,470 - INFO - CONDITION PRODUCER STARTED
+2026-09-17 04:19:49,470 - INFO - ========================================
+2026-09-17 04:19:49,472 - INFO - <KafkaTCPTransport [::1:9092<-56666]>: connected to <socket.socket fd=1032, family=23, type=1, proto=0, laddr=('::1', 56666, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:19:49,476 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-56666] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:19:49,480 - INFO - ProducerId set to 4 with epoch 0
+2026-09-17 04:19:51,632 - INFO - Started reading conditions in batches of 5000
+2026-09-17 04:21:23,694 - INFO - Batch 1 fetched: 5000 records
+2026-09-17 04:21:23,698 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 04:48:03,247 - WARNING - <KafkaConnection node_id=1 host=[::1:9092<-56666] broker_version=(4, 0) (connected)>: Request timed out after 29999 ms. Closing connection.
+2026-09-17 04:48:03,248 - ERROR - <KafkaTCPTransport [::1:9092<-56666]>: Abort ([Error 7] RequestTimedOutError: Request timed out after 29999 ms)
+2026-09-17 04:48:03,249 - ERROR - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection lost: [Error 7] RequestTimedOutError: Request timed out after 29999 ms
+2026-09-17 04:48:03,249 - ERROR - <Sender client_id=kafka-python-producer-1 transactional_id=None>: Error sending produce request to node 1: [Error 7] RequestTimedOutError: Request timed out after 29999 ms
+2026-09-17 04:48:03,250 - WARNING - Failed to produce messages to topic-partition TopicPartition(topic='conditions', partition=1) with base offset None: [Error 7] RequestTimedOutError: Request timed out after 29999 ms
+2026-09-17 04:48:03,250 - WARNING - Failed to produce messages to topic-partition TopicPartition(topic='conditions', partition=2) with base offset None: [Error 7] RequestTimedOutError: Request timed out after 29999 ms
+2026-09-17 04:48:03,250 - ERROR - <Sender client_id=kafka-python-producer-1 transactional_id=None>: Error sending produce request to node 1: [Error 7] RequestTimedOutError: Request timed out after 29999 ms
+2026-09-17 04:48:03,251 - WARNING - Failed to produce messages to topic-partition TopicPartition(topic='conditions', partition=0) with base offset None: [Error 7] RequestTimedOutError: Request timed out after 29999 ms
+2026-09-17 04:48:03,252 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 04:48:03,861 - WARNING - Failed to produce messages to topic-partition TopicPartition(topic='conditions', partition=2) with base offset None: KafkaTimeoutError: Expiring 43 record(s) for TopicPartition(topic='conditions', partition=2): 1599973 ms has passed since batch creation
+2026-09-17 04:48:03,862 - ERROR - <Sender client_id=kafka-python-producer-1 transactional_id=None>: Uncaught error in kafka producer I/O thread
+Traceback (most recent call last):
+  File "C:\Users\jagdi\AppData\Local\Programs\Python\Python314\Lib\site-packages\kafka\producer\sender.py", line 113, in run
+    self.run_once()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\jagdi\AppData\Local\Programs\Python\Python314\Lib\site-packages\kafka\producer\sender.py", line 187, in run_once
+    poll_timeout_ms = self._send_producer_data()
+  File "C:\Users\jagdi\AppData\Local\Programs\Python\Python314\Lib\site-packages\kafka\producer\sender.py", line 247, in _send_producer_data
+    self._complete_batch_with_exception(expired_batch, Errors.KafkaTimeoutError(error_message))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jagdi\AppData\Local\Programs\Python\Python314\Lib\site-packages\kafka\producer\sender.py", line 488, in _complete_batch_with_exception
+    self._dispatch_error(batch, exception, partition_response=None)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jagdi\AppData\Local\Programs\Python\Python314\Lib\site-packages\kafka\producer\sender.py", line 588, in _dispatch_error
+    self._accumulator.muted.remove(batch.topic_partition)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: TopicPartition(topic='conditions', partition=2)
+2026-09-17 04:48:03,913 - INFO - <KafkaTCPTransport [::1:9092<-52588]>: connected to <socket.socket fd=668, family=23, type=1, proto=0, laddr=('::1', 52588, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:48:04,412 - ERROR - Condition producer failed: [Error 7] RequestTimedOutError: Request timed out after 29999 ms
+Traceback (most recent call last):
+  File "c:\Users\jagdi\OneDrive\Documents\Desktop\NexuxHealth\kafka\producers\condition_producer.py", line 184, in main
+    future.get(timeout=30)
+    ~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\jagdi\AppData\Local\Programs\Python\Python314\Lib\site-packages\kafka\producer\future.py", line 108, in get
+    raise self.exception # pylint: disable-msg=raising-bad-type
+    ^^^^^^^^^^^^^^^^^^^^
+kafka.errors.RequestTimedOutError: [Error 7] RequestTimedOutError: Request timed out after 29999 ms
+2026-09-17 04:48:04,414 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-52588] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:48:04,529 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 04:50:00,841 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 04:50:00,841 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 04:50:00,852 - INFO - <KafkaTCPTransport [::1:9092<-60010]>: connected to <socket.socket fd=624, family=23, type=1, proto=0, laddr=('::1', 60010, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:50:00,865 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-60010] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 04:50:00,865 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-60010] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:50:00,872 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:50:00,873 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:50:00,873 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 04:50:00,873 - INFO - <KafkaTCPTransport [::1:9092<-60010]>: Closing transport
+2026-09-17 04:50:00,874 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:50:00,874 - INFO - Starting metadata refresh loop
+2026-09-17 04:50:00,874 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 04:50:00,875 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 04:50:00,875 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 04:50:00,875 - INFO - ===================================
+2026-09-17 04:50:00,876 - INFO - MEDICATION PRODUCER STARTED
+2026-09-17 04:50:00,876 - INFO - ===================================
+2026-09-17 04:50:00,878 - INFO - <KafkaTCPTransport [::1:9092<-60011]>: connected to <socket.socket fd=856, family=23, type=1, proto=0, laddr=('::1', 60011, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:50:00,884 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-60011] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:50:00,888 - INFO - ProducerId set to 5 with epoch 0
+2026-09-17 04:50:03,067 - ERROR - Medication producer failed: 'NoneType' object is not iterable
+Traceback (most recent call last):
+  File "c:\Users\jagdi\OneDrive\Documents\Desktop\NexuxHealth\kafka\producers\medication_producer.py", line 133, in main
+    for desc in cursor.description
+                ^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not iterable
+2026-09-17 04:50:03,348 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-09-17 04:50:03,349 - INFO - <KafkaTCPTransport [::1:9092<-60011]>: Closing transport
+2026-09-17 04:50:03,350 - INFO - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:50:03,350 - INFO - Stopping metadata refresh loop
+2026-09-17 04:51:42,330 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 04:51:42,330 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 04:51:42,340 - INFO - <KafkaTCPTransport [::1:9092<-51375]>: connected to <socket.socket fd=816, family=23, type=1, proto=0, laddr=('::1', 51375, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:51:42,351 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-51375] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 04:51:42,351 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-51375] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:51:42,356 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:51:42,356 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 04:51:42,356 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 04:51:42,357 - INFO - <KafkaTCPTransport [::1:9092<-51375]>: Closing transport
+2026-09-17 04:51:42,357 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 04:51:42,357 - INFO - Starting metadata refresh loop
+2026-09-17 04:51:42,357 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 04:51:42,358 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 04:51:42,358 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 04:51:42,359 - INFO - ===================================
+2026-09-17 04:51:42,359 - INFO - MEDICATION PRODUCER STARTED
+2026-09-17 04:51:42,359 - INFO - ===================================
+2026-09-17 04:51:42,360 - INFO - <KafkaTCPTransport [::1:9092<-51376]>: connected to <socket.socket fd=888, family=23, type=1, proto=0, laddr=('::1', 51376, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 04:51:42,365 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-51376] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 04:51:42,367 - INFO - ProducerId set to 6 with epoch 0
+2026-09-17 04:51:43,885 - INFO - Connected to PostgreSQL
+2026-09-17 04:51:44,219 - INFO - Started reading medications in batches of 5000
+2026-09-17 04:55:11,458 - INFO - Batch 1 fetched: 5000 records
+2026-09-17 04:55:11,462 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 04:55:13,395 - INFO - Batch 1 completed | Total records sent: 5000
+2026-09-17 04:55:14,327 - INFO - Batch 2 fetched: 5000 records
+2026-09-17 04:55:16,568 - INFO - Batch 2 completed | Total records sent: 10000
+2026-09-17 04:55:17,831 - INFO - Batch 3 fetched: 5000 records
+2026-09-17 04:55:20,762 - INFO - Batch 3 completed | Total records sent: 15000
+2026-09-17 04:55:22,937 - INFO - Batch 4 fetched: 5000 records
+2026-09-17 04:55:25,698 - INFO - Batch 4 completed | Total records sent: 20000
+2026-09-17 04:55:27,567 - INFO - Batch 5 fetched: 5000 records
+2026-09-17 04:55:31,498 - INFO - Batch 5 completed | Total records sent: 25000
+2026-09-17 04:55:33,634 - INFO - Batch 6 fetched: 5000 records
+2026-09-17 04:55:37,252 - INFO - Batch 6 completed | Total records sent: 30000
+2026-09-17 04:55:38,803 - INFO - Batch 7 fetched: 5000 records
+2026-09-17 04:55:41,964 - INFO - Batch 7 completed | Total records sent: 35000
+2026-09-17 04:55:43,596 - INFO - Batch 8 fetched: 5000 records
+2026-09-17 04:55:47,120 - INFO - Batch 8 completed | Total records sent: 40000
+2026-09-17 04:55:48,668 - INFO - Batch 9 fetched: 5000 records
+2026-09-17 04:55:51,266 - INFO - Batch 9 completed | Total records sent: 45000
+2026-09-17 04:55:52,588 - INFO - Batch 10 fetched: 5000 records
+2026-09-17 04:55:54,980 - INFO - Batch 10 completed | Total records sent: 50000
+2026-09-17 04:55:57,131 - INFO - Batch 11 fetched: 5000 records
+2026-09-17 04:56:01,374 - INFO - Batch 11 completed | Total records sent: 55000
+2026-09-17 04:56:02,971 - INFO - Batch 12 fetched: 5000 records
+2026-09-17 04:56:06,410 - INFO - Batch 12 completed | Total records sent: 60000
+2026-09-17 04:56:08,440 - INFO - Batch 13 fetched: 5000 records
+2026-09-17 04:56:11,086 - INFO - Batch 13 completed | Total records sent: 65000
+2026-09-17 04:56:12,207 - INFO - Batch 14 fetched: 5000 records
+2026-09-17 04:56:15,635 - INFO - Batch 14 completed | Total records sent: 70000
+2026-09-17 04:56:17,191 - INFO - Batch 15 fetched: 5000 records
+2026-09-17 04:56:20,171 - INFO - Batch 15 completed | Total records sent: 75000
+2026-09-17 04:56:22,442 - INFO - Batch 16 fetched: 5000 records
+2026-09-17 04:56:26,559 - INFO - Batch 16 completed | Total records sent: 80000
+2026-09-17 04:56:28,525 - INFO - Batch 17 fetched: 5000 records
+2026-09-17 04:56:32,085 - INFO - Batch 17 completed | Total records sent: 85000
+2026-09-17 04:56:33,925 - INFO - Batch 18 fetched: 5000 records
+2026-09-17 04:56:38,150 - INFO - Batch 18 completed | Total records sent: 90000
+2026-09-17 04:56:40,154 - INFO - Batch 19 fetched: 5000 records
+2026-09-17 04:56:44,298 - INFO - Batch 19 completed | Total records sent: 95000
+2026-09-17 04:56:45,657 - INFO - Batch 20 fetched: 5000 records
+2026-09-17 04:56:49,297 - INFO - Batch 20 completed | Total records sent: 100000
+2026-09-17 04:56:51,526 - INFO - Batch 21 fetched: 5000 records
+2026-09-17 04:56:54,744 - INFO - Batch 21 completed | Total records sent: 105000
+2026-09-17 04:56:55,980 - INFO - Batch 22 fetched: 5000 records
+2026-09-17 04:56:59,378 - INFO - Batch 22 completed | Total records sent: 110000
+2026-09-17 04:57:01,472 - INFO - Batch 23 fetched: 5000 records
+2026-09-17 04:57:05,040 - INFO - Batch 23 completed | Total records sent: 115000
+2026-09-17 04:57:06,946 - INFO - Batch 24 fetched: 5000 records
+2026-09-17 04:57:10,790 - INFO - Batch 24 completed | Total records sent: 120000
+2026-09-17 04:57:12,608 - INFO - Batch 25 fetched: 5000 records
+2026-09-17 04:57:14,687 - INFO - Batch 25 completed | Total records sent: 125000
+2026-09-17 04:57:16,118 - INFO - Batch 26 fetched: 5000 records
+2026-09-17 04:57:19,710 - INFO - Batch 26 completed | Total records sent: 130000
+2026-09-17 04:57:21,190 - INFO - Batch 27 fetched: 5000 records
+2026-09-17 04:57:24,762 - INFO - Batch 27 completed | Total records sent: 135000
+2026-09-17 04:57:26,542 - INFO - Batch 28 fetched: 5000 records
+2026-09-17 04:57:30,019 - INFO - Batch 28 completed | Total records sent: 140000
+2026-09-17 04:57:31,678 - INFO - Batch 29 fetched: 5000 records
+2026-09-17 04:57:33,260 - INFO - Batch 29 completed | Total records sent: 145000
+2026-09-17 04:57:34,469 - INFO - Batch 30 fetched: 5000 records
+2026-09-17 04:57:36,753 - INFO - Batch 30 completed | Total records sent: 150000
+2026-09-17 04:57:37,997 - INFO - Batch 31 fetched: 5000 records
+2026-09-17 04:57:40,492 - INFO - Batch 31 completed | Total records sent: 155000
+2026-09-17 04:57:41,620 - INFO - Batch 32 fetched: 5000 records
+2026-09-17 04:57:43,761 - INFO - Batch 32 completed | Total records sent: 160000
+2026-09-17 04:57:45,069 - INFO - Batch 33 fetched: 5000 records
+2026-09-17 04:57:48,490 - INFO - Batch 33 completed | Total records sent: 165000
+2026-09-17 04:57:50,444 - INFO - Batch 34 fetched: 5000 records
+2026-09-17 04:57:52,722 - INFO - Batch 34 completed | Total records sent: 170000
+2026-09-17 04:57:53,859 - INFO - Batch 35 fetched: 5000 records
+2026-09-17 04:57:56,737 - INFO - Batch 35 completed | Total records sent: 175000
+2026-09-17 04:57:58,304 - INFO - Batch 36 fetched: 5000 records
+2026-09-17 04:58:01,518 - INFO - Batch 36 completed | Total records sent: 180000
+2026-09-17 04:58:03,544 - INFO - Batch 37 fetched: 5000 records
+2026-09-17 04:58:07,348 - INFO - Batch 37 completed | Total records sent: 185000
+2026-09-17 04:58:08,674 - INFO - Batch 38 fetched: 5000 records
+2026-09-17 04:58:12,343 - INFO - Batch 38 completed | Total records sent: 190000
+2026-09-17 04:58:14,073 - INFO - Batch 39 fetched: 5000 records
+2026-09-17 04:58:16,727 - INFO - Batch 39 completed | Total records sent: 195000
+2026-09-17 04:58:18,214 - INFO - Batch 40 fetched: 5000 records
+2026-09-17 04:58:20,180 - INFO - Batch 40 completed | Total records sent: 200000
+2026-09-17 04:58:21,333 - INFO - Batch 41 fetched: 5000 records
+2026-09-17 04:58:24,020 - INFO - Batch 41 completed | Total records sent: 205000
+2026-09-17 04:58:26,291 - INFO - Batch 42 fetched: 5000 records
+2026-09-17 04:58:29,754 - INFO - Batch 42 completed | Total records sent: 210000
+2026-09-17 04:58:31,402 - INFO - Batch 43 fetched: 5000 records
+2026-09-17 04:58:35,210 - INFO - Batch 43 completed | Total records sent: 215000
+2026-09-17 04:58:36,877 - INFO - Batch 44 fetched: 5000 records
+2026-09-17 04:58:40,297 - INFO - Batch 44 completed | Total records sent: 220000
+2026-09-17 04:58:42,062 - INFO - Batch 45 fetched: 5000 records
+2026-09-17 04:58:45,623 - INFO - Batch 45 completed | Total records sent: 225000
+2026-09-17 04:58:47,532 - INFO - Batch 46 fetched: 5000 records
+2026-09-17 04:58:50,778 - INFO - Batch 46 completed | Total records sent: 230000
+2026-09-17 04:58:52,912 - INFO - Batch 47 fetched: 5000 records
+2026-09-17 04:58:56,009 - INFO - Batch 47 completed | Total records sent: 235000
+2026-09-17 04:58:57,793 - INFO - Batch 48 fetched: 5000 records
+2026-09-17 04:59:01,157 - INFO - Batch 48 completed | Total records sent: 240000
+2026-09-17 04:59:02,689 - INFO - Batch 49 fetched: 5000 records
+2026-09-17 04:59:05,658 - INFO - Batch 49 completed | Total records sent: 245000
+2026-09-17 04:59:07,803 - INFO - Batch 50 fetched: 5000 records
+2026-09-17 04:59:11,687 - INFO - Batch 50 completed | Total records sent: 250000
+2026-09-17 04:59:13,564 - INFO - Batch 51 fetched: 5000 records
+2026-09-17 04:59:16,392 - INFO - Batch 51 completed | Total records sent: 255000
+2026-09-17 04:59:17,935 - INFO - Batch 52 fetched: 5000 records
+2026-09-17 04:59:20,561 - INFO - Batch 52 completed | Total records sent: 260000
+2026-09-17 04:59:22,082 - INFO - Batch 53 fetched: 5000 records
+2026-09-17 04:59:24,894 - INFO - Batch 53 completed | Total records sent: 265000
+2026-09-17 04:59:27,092 - INFO - Batch 54 fetched: 5000 records
+2026-09-17 04:59:30,907 - INFO - Batch 54 completed | Total records sent: 270000
+2026-09-17 04:59:33,079 - INFO - Batch 55 fetched: 5000 records
+2026-09-17 04:59:34,981 - INFO - Batch 55 completed | Total records sent: 275000
+2026-09-17 04:59:36,362 - INFO - Batch 56 fetched: 5000 records
+2026-09-17 04:59:39,464 - INFO - Batch 56 completed | Total records sent: 280000
+2026-09-17 04:59:40,670 - INFO - Batch 57 fetched: 5000 records
+2026-09-17 04:59:44,326 - INFO - Batch 57 completed | Total records sent: 285000
+2026-09-17 04:59:46,507 - INFO - Batch 58 fetched: 5000 records
+2026-09-17 04:59:49,406 - INFO - Batch 58 completed | Total records sent: 290000
+2026-09-17 04:59:50,834 - INFO - Batch 59 fetched: 5000 records
+2026-09-17 04:59:55,641 - INFO - Batch 59 completed | Total records sent: 295000
+2026-09-17 04:59:57,602 - INFO - Batch 60 fetched: 5000 records
+2026-09-17 05:00:00,320 - INFO - Batch 60 completed | Total records sent: 300000
+2026-09-17 05:00:01,298 - INFO - Batch 61 fetched: 5000 records
+2026-09-17 05:00:03,763 - INFO - Batch 61 completed | Total records sent: 305000
+2026-09-17 05:00:05,581 - INFO - Batch 62 fetched: 5000 records
+2026-09-17 05:00:09,229 - INFO - Batch 62 completed | Total records sent: 310000
+2026-09-17 05:00:11,478 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 05:00:11,697 - INFO - Batch 63 fetched: 5000 records
+2026-09-17 05:00:14,947 - INFO - Batch 63 completed | Total records sent: 315000
+2026-09-17 05:00:16,599 - INFO - Batch 64 fetched: 5000 records
+2026-09-17 05:00:20,081 - INFO - Batch 64 completed | Total records sent: 320000
+2026-09-17 05:00:21,677 - INFO - Batch 65 fetched: 5000 records
+2026-09-17 05:00:23,828 - INFO - Batch 65 completed | Total records sent: 325000
+2026-09-17 05:00:25,417 - INFO - Batch 66 fetched: 5000 records
+2026-09-17 05:00:28,486 - INFO - Batch 66 completed | Total records sent: 330000
+2026-09-17 05:00:29,728 - INFO - Batch 67 fetched: 5000 records
+2026-09-17 05:00:33,748 - INFO - Batch 67 completed | Total records sent: 335000
+2026-09-17 05:00:35,681 - INFO - Batch 68 fetched: 5000 records
+2026-09-17 05:00:38,216 - INFO - Batch 68 completed | Total records sent: 340000
+2026-09-17 05:00:39,675 - INFO - Batch 69 fetched: 5000 records
+2026-09-17 05:00:43,968 - INFO - Batch 69 completed | Total records sent: 345000
+2026-09-17 05:00:45,912 - INFO - Batch 70 fetched: 5000 records
+2026-09-17 05:00:49,497 - INFO - Batch 70 completed | Total records sent: 350000
+2026-09-17 05:00:51,480 - INFO - Batch 71 fetched: 5000 records
+2026-09-17 05:00:54,925 - INFO - Batch 71 completed | Total records sent: 355000
+2026-09-17 05:00:57,205 - INFO - Batch 72 fetched: 5000 records
+2026-09-17 05:01:00,721 - INFO - Batch 72 completed | Total records sent: 360000
+2026-09-17 05:01:02,896 - INFO - Batch 73 fetched: 5000 records
+2026-09-17 05:01:06,422 - INFO - Batch 73 completed | Total records sent: 365000
+2026-09-17 05:01:08,336 - INFO - Batch 74 fetched: 5000 records
+2026-09-17 05:01:11,792 - INFO - Batch 74 completed | Total records sent: 370000
+2026-09-17 05:01:13,357 - INFO - Batch 75 fetched: 5000 records
+2026-09-17 05:01:16,335 - INFO - Batch 75 completed | Total records sent: 375000
+2026-09-17 05:01:18,530 - INFO - Batch 76 fetched: 5000 records
+2026-09-17 05:01:21,925 - INFO - Batch 76 completed | Total records sent: 380000
+2026-09-17 05:01:23,892 - INFO - Batch 77 fetched: 5000 records
+2026-09-17 05:01:27,349 - INFO - Batch 77 completed | Total records sent: 385000
+2026-09-17 05:01:28,764 - INFO - Batch 78 fetched: 5000 records
+2026-09-17 05:01:32,089 - INFO - Batch 78 completed | Total records sent: 390000
+2026-09-17 05:01:34,348 - INFO - Batch 79 fetched: 5000 records
+2026-09-17 05:01:37,481 - INFO - Batch 79 completed | Total records sent: 395000
+2026-09-17 05:01:39,038 - INFO - Batch 80 fetched: 5000 records
+2026-09-17 05:01:42,553 - INFO - Batch 80 completed | Total records sent: 400000
+2026-09-17 05:01:43,624 - INFO - Batch 81 fetched: 5000 records
+2026-09-17 05:01:46,547 - INFO - Batch 81 completed | Total records sent: 405000
+2026-09-17 05:01:48,006 - INFO - Batch 82 fetched: 5000 records
+2026-09-17 05:01:50,986 - INFO - Batch 82 completed | Total records sent: 410000
+2026-09-17 05:01:51,634 - INFO - Batch 83 fetched: 5000 records
+2026-09-17 05:01:54,235 - INFO - Batch 83 completed | Total records sent: 415000
+2026-09-17 05:01:54,654 - INFO - Batch 84 fetched: 5000 records
+2026-09-17 05:01:58,199 - INFO - Batch 84 completed | Total records sent: 420000
+2026-09-17 05:02:00,766 - INFO - Batch 85 fetched: 5000 records
+2026-09-17 05:02:02,306 - INFO - Batch 85 completed | Total records sent: 425000
+2026-09-17 05:02:03,452 - INFO - Batch 86 fetched: 5000 records
+2026-09-17 05:02:07,400 - INFO - Batch 86 completed | Total records sent: 430000
+2026-09-17 05:02:08,014 - INFO - Batch 87 fetched: 5000 records
+2026-09-17 05:02:10,889 - INFO - Batch 87 completed | Total records sent: 435000
+2026-09-17 05:02:12,025 - INFO - Batch 88 fetched: 5000 records
+2026-09-17 05:02:14,687 - INFO - Batch 88 completed | Total records sent: 440000
+2026-09-17 05:02:15,774 - INFO - Batch 89 fetched: 5000 records
+2026-09-17 05:02:19,960 - INFO - Batch 89 completed | Total records sent: 445000
+2026-09-17 05:02:21,726 - INFO - Batch 90 fetched: 5000 records
+2026-09-17 05:02:25,580 - INFO - Batch 90 completed | Total records sent: 450000
+2026-09-17 05:02:28,031 - INFO - Batch 91 fetched: 5000 records
+2026-09-17 05:02:31,388 - INFO - Batch 91 completed | Total records sent: 455000
+2026-09-17 05:02:33,680 - INFO - Batch 92 fetched: 5000 records
+2026-09-17 05:02:37,385 - INFO - Batch 92 completed | Total records sent: 460000
+2026-09-17 05:02:39,270 - INFO - Batch 93 fetched: 5000 records
+2026-09-17 05:02:42,386 - INFO - Batch 93 completed | Total records sent: 465000
+2026-09-17 05:02:44,214 - INFO - Batch 94 fetched: 5000 records
+2026-09-17 05:02:47,930 - INFO - Batch 94 completed | Total records sent: 470000
+2026-09-17 05:02:50,244 - INFO - Batch 95 fetched: 5000 records
+2026-09-17 05:02:53,860 - INFO - Batch 95 completed | Total records sent: 475000
+2026-09-17 05:02:55,896 - INFO - Batch 96 fetched: 5000 records
+2026-09-17 05:02:59,456 - INFO - Batch 96 completed | Total records sent: 480000
+2026-09-17 05:03:01,904 - INFO - Batch 97 fetched: 5000 records
+2026-09-17 05:03:06,840 - INFO - Batch 97 completed | Total records sent: 485000
+2026-09-17 05:03:08,785 - INFO - Batch 98 fetched: 5000 records
+2026-09-17 05:03:12,642 - INFO - Batch 98 completed | Total records sent: 490000
+2026-09-17 05:03:14,417 - INFO - Batch 99 fetched: 5000 records
+2026-09-17 05:03:16,400 - INFO - Batch 99 completed | Total records sent: 495000
+2026-09-17 05:03:18,047 - INFO - Batch 100 fetched: 5000 records
+2026-09-17 05:03:19,784 - INFO - Batch 100 completed | Total records sent: 500000
+2026-09-17 05:03:21,287 - INFO - Batch 101 fetched: 5000 records
+2026-09-17 05:03:24,268 - INFO - Batch 101 completed | Total records sent: 505000
+2026-09-17 05:03:26,336 - INFO - Batch 102 fetched: 5000 records
+2026-09-17 05:03:29,754 - INFO - Batch 102 completed | Total records sent: 510000
+2026-09-17 05:03:31,908 - INFO - Batch 103 fetched: 5000 records
+2026-09-17 05:03:36,079 - INFO - Batch 103 completed | Total records sent: 515000
+2026-09-17 05:03:38,162 - INFO - Batch 104 fetched: 5000 records
+2026-09-17 05:03:41,385 - INFO - Batch 104 completed | Total records sent: 520000
+2026-09-17 05:03:42,669 - INFO - Batch 105 fetched: 5000 records
+2026-09-17 05:03:46,066 - INFO - Batch 105 completed | Total records sent: 525000
+2026-09-17 05:03:47,228 - INFO - Batch 106 fetched: 5000 records
+2026-09-17 05:03:50,732 - INFO - Batch 106 completed | Total records sent: 530000
+2026-09-17 05:03:52,306 - INFO - Batch 107 fetched: 5000 records
+2026-09-17 05:03:55,982 - INFO - Batch 107 completed | Total records sent: 535000
+2026-09-17 05:03:57,945 - INFO - Batch 108 fetched: 5000 records
+2026-09-17 05:04:01,197 - INFO - Batch 108 completed | Total records sent: 540000
+2026-09-17 05:04:02,801 - INFO - Batch 109 fetched: 5000 records
+2026-09-17 05:04:05,606 - INFO - Batch 109 completed | Total records sent: 545000
+2026-09-17 05:04:06,956 - INFO - Batch 110 fetched: 5000 records
+2026-09-17 05:04:10,128 - INFO - Batch 110 completed | Total records sent: 550000
+2026-09-17 05:04:11,309 - INFO - Batch 111 fetched: 5000 records
+2026-09-17 05:04:12,894 - INFO - Batch 111 completed | Total records sent: 555000
+2026-09-17 05:04:13,609 - INFO - Batch 112 fetched: 5000 records
+2026-09-17 05:04:15,538 - INFO - Batch 112 completed | Total records sent: 560000
+2026-09-17 05:04:17,028 - INFO - Batch 113 fetched: 5000 records
+2026-09-17 05:04:20,415 - INFO - Batch 113 completed | Total records sent: 565000
+2026-09-17 05:04:21,338 - INFO - Batch 114 fetched: 5000 records
+2026-09-17 05:04:24,709 - INFO - Batch 114 completed | Total records sent: 570000
+2026-09-17 05:04:26,166 - INFO - Batch 115 fetched: 5000 records
+2026-09-17 05:04:29,417 - INFO - Batch 115 completed | Total records sent: 575000
+2026-09-17 05:04:31,157 - INFO - Batch 116 fetched: 5000 records
+2026-09-17 05:04:34,659 - INFO - Batch 116 completed | Total records sent: 580000
+2026-09-17 05:04:36,568 - INFO - Batch 117 fetched: 5000 records
+2026-09-17 05:04:40,502 - INFO - Batch 117 completed | Total records sent: 585000
+2026-09-17 05:04:42,516 - INFO - Batch 118 fetched: 5000 records
+2026-09-17 05:04:45,932 - INFO - Batch 118 completed | Total records sent: 590000
+2026-09-17 05:04:47,617 - INFO - Batch 119 fetched: 5000 records
+2026-09-17 05:04:51,157 - INFO - Batch 119 completed | Total records sent: 595000
+2026-09-17 05:04:52,964 - INFO - Batch 120 fetched: 5000 records
+2026-09-17 05:04:55,721 - INFO - Batch 120 completed | Total records sent: 600000
+2026-09-17 05:04:57,185 - INFO - Batch 121 fetched: 5000 records
+2026-09-17 05:05:00,339 - INFO - Batch 121 completed | Total records sent: 605000
+2026-09-17 05:05:02,259 - INFO - Batch 122 fetched: 5000 records
+2026-09-17 05:05:06,219 - INFO - Batch 122 completed | Total records sent: 610000
+2026-09-17 05:05:08,244 - INFO - Batch 123 fetched: 5000 records
+2026-09-17 05:05:11,514 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 05:05:11,882 - INFO - Batch 123 completed | Total records sent: 615000
+2026-09-17 05:05:13,625 - INFO - Batch 124 fetched: 5000 records
+2026-09-17 05:05:16,103 - INFO - Batch 124 completed | Total records sent: 620000
+2026-09-17 05:05:20,678 - INFO - Batch 125 fetched: 5000 records
+2026-09-17 05:05:24,838 - INFO - Batch 125 completed | Total records sent: 625000
+2026-09-17 05:05:26,735 - INFO - Batch 126 fetched: 5000 records
+2026-09-17 05:05:30,884 - INFO - Batch 126 completed | Total records sent: 630000
+2026-09-17 05:05:32,788 - INFO - Batch 127 fetched: 5000 records
+2026-09-17 05:05:35,519 - INFO - Batch 127 completed | Total records sent: 635000
+2026-09-17 05:05:37,048 - INFO - Batch 128 fetched: 5000 records
+2026-09-17 05:05:40,369 - INFO - Batch 128 completed | Total records sent: 640000
+2026-09-17 05:05:41,787 - INFO - Batch 129 fetched: 5000 records
+2026-09-17 05:05:45,170 - INFO - Batch 129 completed | Total records sent: 645000
+2026-09-17 05:05:47,457 - INFO - Batch 130 fetched: 5000 records
+2026-09-17 05:05:51,602 - INFO - Batch 130 completed | Total records sent: 650000
+2026-09-17 05:05:52,882 - INFO - Batch 131 fetched: 5000 records
+2026-09-17 05:05:55,741 - INFO - Batch 131 completed | Total records sent: 655000
+2026-09-17 05:05:57,280 - INFO - Batch 132 fetched: 5000 records
+2026-09-17 05:06:00,721 - INFO - Batch 132 completed | Total records sent: 660000
+2026-09-17 05:06:02,312 - INFO - Batch 133 fetched: 5000 records
+2026-09-17 05:06:05,680 - INFO - Batch 133 completed | Total records sent: 665000
+2026-09-17 05:06:07,316 - INFO - Batch 134 fetched: 5000 records
+2026-09-17 05:06:10,819 - INFO - Batch 134 completed | Total records sent: 670000
+2026-09-17 05:06:12,587 - INFO - Batch 135 fetched: 5000 records
+2026-09-17 05:06:15,783 - INFO - Batch 135 completed | Total records sent: 675000
+2026-09-17 05:06:17,533 - INFO - Batch 136 fetched: 5000 records
+2026-09-17 05:06:21,249 - INFO - Batch 136 completed | Total records sent: 680000
+2026-09-17 05:06:22,839 - INFO - Batch 137 fetched: 5000 records
+2026-09-17 05:06:26,079 - INFO - Batch 137 completed | Total records sent: 685000
+2026-09-17 05:06:28,720 - INFO - Batch 138 fetched: 5000 records
+2026-09-17 05:06:32,110 - INFO - Batch 138 completed | Total records sent: 690000
+2026-09-17 05:06:34,314 - INFO - Batch 139 fetched: 5000 records
+2026-09-17 05:06:37,824 - INFO - Batch 139 completed | Total records sent: 695000
+2026-09-17 05:06:39,909 - INFO - Batch 140 fetched: 5000 records
+2026-09-17 05:06:43,171 - INFO - Batch 140 completed | Total records sent: 700000
+2026-09-17 05:06:45,275 - INFO - Batch 141 fetched: 5000 records
+2026-09-17 05:06:49,035 - INFO - Batch 141 completed | Total records sent: 705000
+2026-09-17 05:06:51,090 - INFO - Batch 142 fetched: 5000 records
+2026-09-17 05:06:54,544 - INFO - Batch 142 completed | Total records sent: 710000
+2026-09-17 05:06:56,508 - INFO - Batch 143 fetched: 5000 records
+2026-09-17 05:07:00,657 - INFO - Batch 143 completed | Total records sent: 715000
+2026-09-17 05:07:02,610 - INFO - Batch 144 fetched: 5000 records
+2026-09-17 05:07:05,660 - INFO - Batch 144 completed | Total records sent: 720000
+2026-09-17 05:07:07,699 - INFO - Batch 145 fetched: 5000 records
+2026-09-17 05:07:11,491 - INFO - Batch 145 completed | Total records sent: 725000
+2026-09-17 05:07:13,452 - INFO - Batch 146 fetched: 5000 records
+2026-09-17 05:07:16,707 - INFO - Batch 146 completed | Total records sent: 730000
+2026-09-17 05:07:18,449 - INFO - Batch 147 fetched: 5000 records
+2026-09-17 05:07:22,426 - INFO - Batch 147 completed | Total records sent: 735000
+2026-09-17 05:07:24,365 - INFO - Batch 148 fetched: 5000 records
+2026-09-17 05:07:27,765 - INFO - Batch 148 completed | Total records sent: 740000
+2026-09-17 05:07:29,415 - INFO - Batch 149 fetched: 5000 records
+2026-09-17 05:07:32,865 - INFO - Batch 149 completed | Total records sent: 745000
+2026-09-17 05:07:35,135 - INFO - Batch 150 fetched: 5000 records
+2026-09-17 05:07:38,506 - INFO - Batch 150 completed | Total records sent: 750000
+2026-09-17 05:07:40,151 - INFO - Batch 151 fetched: 5000 records
+2026-09-17 05:07:44,132 - INFO - Batch 151 completed | Total records sent: 755000
+2026-09-17 05:07:46,497 - INFO - Batch 152 fetched: 5000 records
+2026-09-17 05:07:49,806 - INFO - Batch 152 completed | Total records sent: 760000
+2026-09-17 05:07:52,151 - INFO - Batch 153 fetched: 5000 records
+2026-09-17 05:07:55,345 - INFO - Batch 153 completed | Total records sent: 765000
+2026-09-17 05:07:57,047 - INFO - Batch 154 fetched: 5000 records
+2026-09-17 05:07:58,990 - INFO - Batch 154 completed | Total records sent: 770000
+2026-09-17 05:08:00,632 - INFO - Batch 155 fetched: 5000 records
+2026-09-17 05:08:03,035 - INFO - Batch 155 completed | Total records sent: 775000
+2026-09-17 05:08:04,137 - INFO - Batch 156 fetched: 5000 records
+2026-09-17 05:08:07,107 - INFO - Batch 156 completed | Total records sent: 780000
+2026-09-17 05:08:09,228 - INFO - Batch 157 fetched: 5000 records
+2026-09-17 05:08:12,233 - INFO - Batch 157 completed | Total records sent: 785000
+2026-09-17 05:08:13,816 - INFO - Batch 158 fetched: 5000 records
+2026-09-17 05:08:17,459 - INFO - Batch 158 completed | Total records sent: 790000
+2026-09-17 05:08:19,347 - INFO - Batch 159 fetched: 5000 records
+2026-09-17 05:08:22,636 - INFO - Batch 159 completed | Total records sent: 795000
+2026-09-17 05:08:24,627 - INFO - Batch 160 fetched: 5000 records
+2026-09-17 05:08:27,301 - INFO - Batch 160 completed | Total records sent: 800000
+2026-09-17 05:08:29,588 - INFO - Batch 161 fetched: 5000 records
+2026-09-17 05:08:32,501 - INFO - Batch 161 completed | Total records sent: 805000
+2026-09-17 05:08:33,661 - INFO - Batch 162 fetched: 5000 records
+2026-09-17 05:08:36,562 - INFO - Batch 162 completed | Total records sent: 810000
+2026-09-17 05:08:37,848 - INFO - Batch 163 fetched: 5000 records
+2026-09-17 05:08:40,826 - INFO - Batch 163 completed | Total records sent: 815000
+2026-09-17 05:08:45,312 - INFO - Batch 164 fetched: 5000 records
+2026-09-17 05:08:47,933 - INFO - Batch 164 completed | Total records sent: 820000
+2026-09-17 05:08:57,383 - INFO - Batch 165 fetched: 5000 records
+2026-09-17 05:09:01,075 - INFO - Batch 165 completed | Total records sent: 825000
+2026-09-17 05:09:03,552 - INFO - Batch 166 fetched: 5000 records
+2026-09-17 05:09:05,810 - INFO - Batch 166 completed | Total records sent: 830000
+2026-09-17 05:09:08,138 - INFO - Batch 167 fetched: 5000 records
+2026-09-17 05:09:12,034 - INFO - Batch 167 completed | Total records sent: 835000
+2026-09-17 05:09:14,323 - INFO - Batch 168 fetched: 5000 records
+2026-09-17 05:09:17,840 - INFO - Batch 168 completed | Total records sent: 840000
+2026-09-17 05:09:19,998 - INFO - Batch 169 fetched: 5000 records
+2026-09-17 05:09:23,599 - INFO - Batch 169 completed | Total records sent: 845000
+2026-09-17 05:09:25,596 - INFO - Batch 170 fetched: 5000 records
+2026-09-17 05:09:28,718 - INFO - Batch 170 completed | Total records sent: 850000
+2026-09-17 05:09:30,825 - INFO - Batch 171 fetched: 5000 records
+2026-09-17 05:09:34,815 - INFO - Batch 171 completed | Total records sent: 855000
+2026-09-17 05:09:36,567 - INFO - Batch 172 fetched: 5000 records
+2026-09-17 05:09:39,899 - INFO - Batch 172 completed | Total records sent: 860000
+2026-09-17 05:09:41,911 - INFO - Batch 173 fetched: 5000 records
+2026-09-17 05:09:45,329 - INFO - Batch 173 completed | Total records sent: 865000
+2026-09-17 05:09:47,043 - INFO - Batch 174 fetched: 5000 records
+2026-09-17 05:09:50,553 - INFO - Batch 174 completed | Total records sent: 870000
+2026-09-17 05:09:52,199 - INFO - Batch 175 fetched: 5000 records
+2026-09-17 05:09:55,287 - INFO - Batch 175 completed | Total records sent: 875000
+2026-09-17 05:09:57,666 - INFO - Batch 176 fetched: 5000 records
+2026-09-17 05:09:59,888 - INFO - Batch 176 completed | Total records sent: 880000
+2026-09-17 05:10:01,112 - INFO - Batch 177 fetched: 5000 records
+2026-09-17 05:10:02,882 - INFO - Batch 177 completed | Total records sent: 885000
+2026-09-17 05:10:03,630 - INFO - Batch 178 fetched: 5000 records
+2026-09-17 05:10:06,994 - INFO - Batch 178 completed | Total records sent: 890000
+2026-09-17 05:10:08,369 - INFO - Batch 179 fetched: 5000 records
+2026-09-17 05:10:11,542 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 05:10:12,152 - INFO - Batch 179 completed | Total records sent: 895000
+2026-09-17 05:10:13,915 - INFO - Batch 180 fetched: 5000 records
+2026-09-17 05:10:18,518 - INFO - Batch 180 completed | Total records sent: 900000
+2026-09-17 05:10:19,992 - INFO - Batch 181 fetched: 5000 records
+2026-09-17 05:10:23,026 - INFO - Batch 181 completed | Total records sent: 905000
+2026-09-17 05:10:24,707 - INFO - Batch 182 fetched: 5000 records
+2026-09-17 05:10:28,610 - INFO - Batch 182 completed | Total records sent: 910000
+2026-09-17 05:10:30,692 - INFO - Batch 183 fetched: 5000 records
+2026-09-17 05:10:33,388 - INFO - Batch 183 completed | Total records sent: 915000
+2026-09-17 05:10:34,568 - INFO - Batch 184 fetched: 5000 records
+2026-09-17 05:10:37,718 - INFO - Batch 184 completed | Total records sent: 920000
+2026-09-17 05:10:39,395 - INFO - Batch 185 fetched: 5000 records
+2026-09-17 05:10:43,005 - INFO - Batch 185 completed | Total records sent: 925000
+2026-09-17 05:10:45,044 - INFO - Batch 186 fetched: 5000 records
+2026-09-17 05:10:48,422 - INFO - Batch 186 completed | Total records sent: 930000
+2026-09-17 05:10:49,941 - INFO - Batch 187 fetched: 5000 records
+2026-09-17 05:10:53,532 - INFO - Batch 187 completed | Total records sent: 935000
+2026-09-17 05:10:54,777 - INFO - Batch 188 fetched: 5000 records
+2026-09-17 05:10:57,950 - INFO - Batch 188 completed | Total records sent: 940000
+2026-09-17 05:10:59,602 - INFO - Batch 189 fetched: 5000 records
+2026-09-17 05:11:01,908 - INFO - Batch 189 completed | Total records sent: 945000
+2026-09-17 05:11:03,193 - INFO - Batch 190 fetched: 5000 records
+2026-09-17 05:11:07,248 - INFO - Batch 190 completed | Total records sent: 950000
+2026-09-17 05:11:08,987 - INFO - Batch 191 fetched: 5000 records
+2026-09-17 05:11:12,412 - INFO - Batch 191 completed | Total records sent: 955000
+2026-09-17 05:11:14,001 - INFO - Batch 192 fetched: 5000 records
+2026-09-17 05:11:17,096 - INFO - Batch 192 completed | Total records sent: 960000
+2026-09-17 05:11:18,701 - INFO - Batch 193 fetched: 5000 records
+2026-09-17 05:11:22,163 - INFO - Batch 193 completed | Total records sent: 965000
+2026-09-17 05:11:24,288 - INFO - Batch 194 fetched: 5000 records
+2026-09-17 05:11:26,086 - INFO - Batch 194 completed | Total records sent: 970000
+2026-09-17 05:11:27,206 - INFO - Batch 195 fetched: 5000 records
+2026-09-17 05:11:30,097 - INFO - Batch 195 completed | Total records sent: 975000
+2026-09-17 05:11:31,437 - INFO - Batch 196 fetched: 5000 records
+2026-09-17 05:11:34,724 - INFO - Batch 196 completed | Total records sent: 980000
+2026-09-17 05:11:36,677 - INFO - Batch 197 fetched: 5000 records
+2026-09-17 05:11:38,097 - INFO - Batch 197 completed | Total records sent: 985000
+2026-09-17 05:11:39,215 - INFO - Batch 198 fetched: 5000 records
+2026-09-17 05:11:42,714 - INFO - Batch 198 completed | Total records sent: 990000
+2026-09-17 05:11:44,193 - INFO - Batch 199 fetched: 5000 records
+2026-09-17 05:11:47,922 - INFO - Batch 199 completed | Total records sent: 995000
+2026-09-17 05:11:49,387 - INFO - Batch 200 fetched: 5000 records
+2026-09-17 05:11:53,022 - INFO - Batch 200 completed | Total records sent: 1000000
+2026-09-17 05:11:54,999 - INFO - Batch 201 fetched: 5000 records
+2026-09-17 05:11:58,442 - INFO - Batch 201 completed | Total records sent: 1005000
+2026-09-17 05:12:00,017 - INFO - Batch 202 fetched: 5000 records
+2026-09-17 05:12:03,729 - INFO - Batch 202 completed | Total records sent: 1010000
+2026-09-17 05:12:05,404 - INFO - Batch 203 fetched: 5000 records
+2026-09-17 05:12:08,027 - INFO - Batch 203 completed | Total records sent: 1015000
+2026-09-17 05:12:09,403 - INFO - Batch 204 fetched: 5000 records
+2026-09-17 05:12:12,480 - INFO - Batch 204 completed | Total records sent: 1020000
+2026-09-17 05:12:14,213 - INFO - Batch 205 fetched: 5000 records
+2026-09-17 05:12:17,755 - INFO - Batch 205 completed | Total records sent: 1025000
+2026-09-17 05:12:19,092 - INFO - Batch 206 fetched: 5000 records
+2026-09-17 05:12:22,431 - INFO - Batch 206 completed | Total records sent: 1030000
+2026-09-17 05:12:24,021 - INFO - Batch 207 fetched: 5000 records
+2026-09-17 05:12:27,749 - INFO - Batch 207 completed | Total records sent: 1035000
+2026-09-17 05:12:29,606 - INFO - Batch 208 fetched: 5000 records
+2026-09-17 05:12:32,997 - INFO - Batch 208 completed | Total records sent: 1040000
+2026-09-17 05:12:34,591 - INFO - Batch 209 fetched: 5000 records
+2026-09-17 05:12:38,559 - INFO - Batch 209 completed | Total records sent: 1045000
+2026-09-17 05:12:40,702 - INFO - Batch 210 fetched: 5000 records
+2026-09-17 05:12:43,994 - INFO - Batch 210 completed | Total records sent: 1050000
+2026-09-17 05:12:48,406 - INFO - Batch 211 fetched: 5000 records
+2026-09-17 05:12:51,599 - INFO - Batch 211 completed | Total records sent: 1055000
+2026-09-17 05:12:52,170 - INFO - Batch 212 fetched: 5000 records
+2026-09-17 05:12:55,658 - INFO - Batch 212 completed | Total records sent: 1060000
+2026-09-17 05:12:56,213 - INFO - Batch 213 fetched: 5000 records
+2026-09-17 05:12:59,024 - INFO - Batch 213 completed | Total records sent: 1065000
+2026-09-17 05:13:00,451 - INFO - Batch 214 fetched: 5000 records
+2026-09-17 05:13:03,766 - INFO - Batch 214 completed | Total records sent: 1070000
+2026-09-17 05:13:05,144 - INFO - Batch 215 fetched: 5000 records
+2026-09-17 05:13:08,526 - INFO - Batch 215 completed | Total records sent: 1075000
+2026-09-17 05:13:10,403 - INFO - Batch 216 fetched: 5000 records
+2026-09-17 05:13:13,636 - INFO - Batch 216 completed | Total records sent: 1080000
+2026-09-17 05:13:15,168 - INFO - Batch 217 fetched: 5000 records
+2026-09-17 05:13:18,544 - INFO - Batch 217 completed | Total records sent: 1085000
+2026-09-17 05:13:19,802 - INFO - Batch 218 fetched: 5000 records
+2026-09-17 05:13:23,440 - INFO - Batch 218 completed | Total records sent: 1090000
+2026-09-17 05:13:25,918 - INFO - Batch 219 fetched: 5000 records
+2026-09-17 05:13:29,687 - INFO - Batch 219 completed | Total records sent: 1095000
+2026-09-17 05:13:30,896 - INFO - Batch 220 fetched: 5000 records
+2026-09-17 05:13:33,728 - INFO - Batch 220 completed | Total records sent: 1100000
+2026-09-17 05:13:34,776 - INFO - Batch 221 fetched: 5000 records
+2026-09-17 05:13:38,039 - INFO - Batch 221 completed | Total records sent: 1105000
+2026-09-17 05:13:39,792 - INFO - Batch 222 fetched: 5000 records
+2026-09-17 05:13:43,276 - INFO - Batch 222 completed | Total records sent: 1110000
+2026-09-17 05:13:45,053 - INFO - Batch 223 fetched: 5000 records
+2026-09-17 05:13:48,403 - INFO - Batch 223 completed | Total records sent: 1115000
+2026-09-17 05:13:50,128 - INFO - Batch 224 fetched: 5000 records
+2026-09-17 05:13:53,867 - INFO - Batch 224 completed | Total records sent: 1120000
+2026-09-17 05:13:55,898 - INFO - Batch 225 fetched: 5000 records
+2026-09-17 05:13:59,400 - INFO - Batch 225 completed | Total records sent: 1125000
+2026-09-17 05:14:00,936 - INFO - Batch 226 fetched: 5000 records
+2026-09-17 05:14:04,763 - INFO - Batch 226 completed | Total records sent: 1130000
+2026-09-17 05:14:06,654 - INFO - Batch 227 fetched: 5000 records
+2026-09-17 05:14:08,689 - INFO - Batch 227 completed | Total records sent: 1135000
+2026-09-17 05:14:09,951 - INFO - Batch 228 fetched: 5000 records
+2026-09-17 05:14:13,062 - INFO - Batch 228 completed | Total records sent: 1140000
+2026-09-17 05:14:14,646 - INFO - Batch 229 fetched: 5000 records
+2026-09-17 05:14:17,802 - INFO - Batch 229 completed | Total records sent: 1145000
+2026-09-17 05:14:19,850 - INFO - Batch 230 fetched: 5000 records
+2026-09-17 05:14:22,591 - INFO - Batch 230 completed | Total records sent: 1150000
+2026-09-17 05:14:23,748 - INFO - Batch 231 fetched: 5000 records
+2026-09-17 05:14:26,499 - INFO - Batch 231 completed | Total records sent: 1155000
+2026-09-17 05:14:28,070 - INFO - Batch 232 fetched: 5000 records
+2026-09-17 05:14:31,693 - INFO - Batch 232 completed | Total records sent: 1160000
+2026-09-17 05:14:33,580 - INFO - Batch 233 fetched: 5000 records
+2026-09-17 05:14:36,147 - INFO - Batch 233 completed | Total records sent: 1165000
+2026-09-17 05:14:37,869 - INFO - Batch 234 fetched: 5000 records
+2026-09-17 05:14:42,202 - INFO - Batch 234 completed | Total records sent: 1170000
+2026-09-17 05:14:44,483 - INFO - Batch 235 fetched: 5000 records
+2026-09-17 05:14:48,217 - INFO - Batch 235 completed | Total records sent: 1175000
+2026-09-17 05:14:49,868 - INFO - Batch 236 fetched: 5000 records
+2026-09-17 05:14:53,571 - INFO - Batch 236 completed | Total records sent: 1180000
+2026-09-17 05:14:55,228 - INFO - Batch 237 fetched: 5000 records
+2026-09-17 05:14:59,045 - INFO - Batch 237 completed | Total records sent: 1185000
+2026-09-17 05:15:01,036 - INFO - Batch 238 fetched: 5000 records
+2026-09-17 05:15:05,114 - INFO - Batch 238 completed | Total records sent: 1190000
+2026-09-17 05:15:07,912 - INFO - Batch 239 fetched: 5000 records
+2026-09-17 05:15:11,535 - INFO - Batch 239 completed | Total records sent: 1195000
+2026-09-17 05:15:11,555 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 05:15:12,396 - INFO - Batch 240 fetched: 5000 records
+2026-09-17 05:15:15,418 - INFO - Batch 240 completed | Total records sent: 1200000
+2026-09-17 05:15:17,449 - INFO - Batch 241 fetched: 5000 records
+2026-09-17 05:15:20,965 - INFO - Batch 241 completed | Total records sent: 1205000
+2026-09-17 05:15:22,519 - INFO - Batch 242 fetched: 5000 records
+2026-09-17 05:15:26,549 - INFO - Batch 242 completed | Total records sent: 1210000
+2026-09-17 05:15:28,637 - INFO - Batch 243 fetched: 5000 records
+2026-09-17 05:15:32,438 - INFO - Batch 243 completed | Total records sent: 1215000
+2026-09-17 05:15:33,847 - INFO - Batch 244 fetched: 5000 records
+2026-09-17 05:15:36,362 - INFO - Batch 244 completed | Total records sent: 1220000
+2026-09-17 05:15:38,512 - INFO - Batch 245 fetched: 5000 records
+2026-09-17 05:15:41,979 - INFO - Batch 245 completed | Total records sent: 1225000
+2026-09-17 05:15:48,638 - INFO - Batch 246 fetched: 5000 records
+2026-09-17 05:15:52,048 - INFO - Batch 246 completed | Total records sent: 1230000
+2026-09-17 05:15:59,031 - INFO - Batch 247 fetched: 5000 records
+2026-09-17 05:16:02,548 - INFO - Batch 247 completed | Total records sent: 1235000
+2026-09-17 05:16:05,530 - INFO - Batch 248 fetched: 5000 records
+2026-09-17 05:16:08,845 - INFO - Batch 248 completed | Total records sent: 1240000
+2026-09-17 05:16:12,032 - INFO - Batch 249 fetched: 5000 records
+2026-09-17 05:16:15,484 - INFO - Batch 249 completed | Total records sent: 1245000
+2026-09-17 05:16:17,780 - INFO - Batch 250 fetched: 5000 records
+2026-09-17 05:16:21,425 - INFO - Batch 250 completed | Total records sent: 1250000
+2026-09-17 05:16:23,550 - INFO - Batch 251 fetched: 5000 records
+2026-09-17 05:16:27,515 - INFO - Batch 251 completed | Total records sent: 1255000
+2026-09-17 05:16:29,545 - INFO - Batch 252 fetched: 5000 records
+2026-09-17 05:16:33,253 - INFO - Batch 252 completed | Total records sent: 1260000
+2026-09-17 05:16:34,674 - INFO - Batch 253 fetched: 5000 records
+2026-09-17 05:16:39,302 - INFO - Batch 253 completed | Total records sent: 1265000
+2026-09-17 05:16:40,803 - INFO - Batch 254 fetched: 5000 records
+2026-09-17 05:16:44,465 - INFO - Batch 254 completed | Total records sent: 1270000
+2026-09-17 05:16:45,276 - INFO - Batch 255 fetched: 5000 records
+2026-09-17 05:16:49,536 - INFO - Batch 255 completed | Total records sent: 1275000
+2026-09-17 05:16:51,051 - INFO - Batch 256 fetched: 5000 records
+2026-09-17 05:16:55,139 - INFO - Batch 256 completed | Total records sent: 1280000
+2026-09-17 05:16:56,923 - INFO - Batch 257 fetched: 5000 records
+2026-09-17 05:17:00,601 - INFO - Batch 257 completed | Total records sent: 1285000
+2026-09-17 05:17:02,252 - INFO - Batch 258 fetched: 5000 records
+2026-09-17 05:17:06,504 - INFO - Batch 258 completed | Total records sent: 1290000
+2026-09-17 05:17:08,867 - INFO - Batch 259 fetched: 5000 records
+2026-09-17 05:17:10,740 - INFO - Batch 259 completed | Total records sent: 1295000
+2026-09-17 05:17:11,867 - INFO - Batch 260 fetched: 5000 records
+2026-09-17 05:17:15,408 - INFO - Batch 260 completed | Total records sent: 1300000
+2026-09-17 05:17:17,703 - INFO - Batch 261 fetched: 5000 records
+2026-09-17 05:17:21,887 - INFO - Batch 261 completed | Total records sent: 1305000
+2026-09-17 05:17:23,494 - INFO - Batch 262 fetched: 5000 records
+2026-09-17 05:17:26,416 - INFO - Batch 262 completed | Total records sent: 1310000
+2026-09-17 05:17:27,769 - INFO - Batch 263 fetched: 5000 records
+2026-09-17 05:17:31,724 - INFO - Batch 263 completed | Total records sent: 1315000
+2026-09-17 05:17:33,311 - INFO - Batch 264 fetched: 5000 records
+2026-09-17 05:17:36,512 - INFO - Batch 264 completed | Total records sent: 1320000
+2026-09-17 05:17:41,102 - INFO - Batch 265 fetched: 5000 records
+2026-09-17 05:17:44,655 - INFO - Batch 265 completed | Total records sent: 1325000
+2026-09-17 05:17:46,326 - INFO - Batch 266 fetched: 5000 records
+2026-09-17 05:17:49,986 - INFO - Batch 266 completed | Total records sent: 1330000
+2026-09-17 05:17:51,898 - INFO - Batch 267 fetched: 5000 records
+2026-09-17 05:17:54,837 - INFO - Batch 267 completed | Total records sent: 1335000
+2026-09-17 05:17:55,949 - INFO - Batch 268 fetched: 5000 records
+2026-09-17 05:17:59,549 - INFO - Batch 268 completed | Total records sent: 1340000
+2026-09-17 05:18:01,337 - INFO - Batch 269 fetched: 5000 records
+2026-09-17 05:18:04,528 - INFO - Batch 269 completed | Total records sent: 1345000
+2026-09-17 05:18:06,135 - INFO - Batch 270 fetched: 5000 records
+2026-09-17 05:18:09,355 - INFO - Batch 270 completed | Total records sent: 1350000
+2026-09-17 05:18:11,690 - INFO - Batch 271 fetched: 5000 records
+2026-09-17 05:18:14,500 - INFO - Batch 271 completed | Total records sent: 1355000
+2026-09-17 05:18:15,388 - INFO - Batch 272 fetched: 5000 records
+2026-09-17 05:18:19,091 - INFO - Batch 272 completed | Total records sent: 1360000
+2026-09-17 05:18:20,743 - INFO - Batch 273 fetched: 5000 records
+2026-09-17 05:18:24,019 - INFO - Batch 273 completed | Total records sent: 1365000
+2026-09-17 05:18:25,891 - INFO - Batch 274 fetched: 5000 records
+2026-09-17 05:18:29,666 - INFO - Batch 274 completed | Total records sent: 1370000
+2026-09-17 05:18:31,768 - INFO - Batch 275 fetched: 5000 records
+2026-09-17 05:18:35,016 - INFO - Batch 275 completed | Total records sent: 1375000
+2026-09-17 05:18:37,029 - INFO - Batch 276 fetched: 5000 records
+2026-09-17 05:18:40,543 - INFO - Batch 276 completed | Total records sent: 1380000
+2026-09-17 05:18:41,635 - INFO - Batch 277 fetched: 5000 records
+2026-09-17 05:18:44,287 - INFO - Batch 277 completed | Total records sent: 1385000
+2026-09-17 05:18:45,531 - INFO - Batch 278 fetched: 5000 records
+2026-09-17 05:18:49,478 - INFO - Batch 278 completed | Total records sent: 1390000
+2026-09-17 05:18:51,251 - INFO - Batch 279 fetched: 5000 records
+2026-09-17 05:18:54,194 - INFO - Batch 279 completed | Total records sent: 1395000
+2026-09-17 05:18:55,564 - INFO - Batch 280 fetched: 5000 records
+2026-09-17 05:18:58,713 - INFO - Batch 280 completed | Total records sent: 1400000
+2026-09-17 05:19:00,450 - INFO - Batch 281 fetched: 5000 records
+2026-09-17 05:19:03,884 - INFO - Batch 281 completed | Total records sent: 1405000
+2026-09-17 05:19:05,842 - INFO - Batch 282 fetched: 5000 records
+2026-09-17 05:19:08,880 - INFO - Batch 282 completed | Total records sent: 1410000
+2026-09-17 05:19:15,570 - INFO - Batch 283 fetched: 5000 records
+2026-09-17 05:19:19,017 - INFO - Batch 283 completed | Total records sent: 1415000
+2026-09-17 05:19:21,076 - INFO - Batch 284 fetched: 5000 records
+2026-09-17 05:21:03,662 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 05:21:04,137 - INFO - Batch 284 completed | Total records sent: 1420000
+2026-09-17 05:21:04,161 - ERROR - Medication producer failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+Traceback (most recent call last):
+  File "c:\Users\jagdi\OneDrive\Documents\Desktop\NexuxHealth\kafka\producers\medication_producer.py", line 232, in main
+    rows = cursor.fetchmany(
+        BATCH_SIZE
+    )
+psycopg2.OperationalError: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-09-17 05:21:04,169 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-09-17 05:21:04,170 - INFO - <KafkaTCPTransport [::1:9092<-51376]>: Closing transport
+2026-09-17 05:21:04,171 - INFO - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 05:21:04,171 - INFO - Stopping metadata refresh loop
+2026-09-17 05:23:11,762 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 05:23:11,763 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 05:23:11,776 - INFO - <KafkaTCPTransport [::1:9092<-52123]>: connected to <socket.socket fd=856, family=23, type=1, proto=0, laddr=('::1', 52123, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 05:23:11,788 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-52123] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 05:23:11,788 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-52123] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 05:23:11,796 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 05:23:11,796 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 05:23:11,796 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 05:23:11,796 - INFO - <KafkaTCPTransport [::1:9092<-52123]>: Closing transport
+2026-09-17 05:23:11,797 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 05:23:11,797 - INFO - Starting metadata refresh loop
+2026-09-17 05:23:11,797 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 05:23:11,798 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 05:23:11,798 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 05:23:11,799 - INFO - ===================================
+2026-09-17 05:23:11,799 - INFO - ALLERGY PRODUCER STARTED
+2026-09-17 05:23:11,799 - INFO - ===================================
+2026-09-17 05:23:11,801 - INFO - <KafkaTCPTransport [::1:9092<-52124]>: connected to <socket.socket fd=876, family=23, type=1, proto=0, laddr=('::1', 52124, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 05:23:11,807 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-52124] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 05:23:11,847 - INFO - ProducerId set to 7 with epoch 0
+2026-09-17 05:23:14,077 - INFO - Connected to PostgreSQL
+2026-09-17 05:23:14,503 - INFO - Started reading allergies in batches of 5000
+2026-09-17 05:23:17,210 - INFO - Batch 1 fetched: 5000 records
+2026-09-17 05:23:17,214 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 05:23:18,709 - INFO - Batch 1 completed | Total records sent: 5000
+2026-09-17 05:23:19,614 - INFO - Batch 2 fetched: 5000 records
+2026-09-17 05:23:21,729 - INFO - Batch 2 completed | Total records sent: 10000
+2026-09-17 05:23:23,102 - INFO - Batch 3 fetched: 5000 records
+2026-09-17 05:23:25,193 - INFO - Batch 3 completed | Total records sent: 15000
+2026-09-17 05:23:26,791 - INFO - Batch 4 fetched: 5000 records
+2026-09-17 05:23:28,869 - INFO - Batch 4 completed | Total records sent: 20000
+2026-09-17 05:23:29,742 - INFO - Batch 5 fetched: 5000 records
+2026-09-17 05:23:31,826 - INFO - Batch 5 completed | Total records sent: 25000
+2026-09-17 05:23:32,717 - INFO - Batch 6 fetched: 5000 records
+2026-09-17 05:23:34,882 - INFO - Batch 6 completed | Total records sent: 30000
+2026-09-17 05:23:35,991 - INFO - Batch 7 fetched: 5000 records
+2026-09-17 05:23:38,107 - INFO - Batch 7 completed | Total records sent: 35000
+2026-09-17 05:23:39,589 - INFO - Batch 8 fetched: 5000 records
+2026-09-17 05:23:41,656 - INFO - Batch 8 completed | Total records sent: 40000
+2026-09-17 05:23:42,593 - INFO - Batch 9 fetched: 5000 records
+2026-09-17 05:23:44,686 - INFO - Batch 9 completed | Total records sent: 45000
+2026-09-17 05:23:45,858 - INFO - Batch 10 fetched: 5000 records
+2026-09-17 05:23:47,989 - INFO - Batch 10 completed | Total records sent: 50000
+2026-09-17 05:23:49,225 - INFO - Batch 11 fetched: 5000 records
+2026-09-17 05:23:51,252 - INFO - Batch 11 completed | Total records sent: 55000
+2026-09-17 05:23:52,604 - INFO - Batch 12 fetched: 5000 records
+2026-09-17 05:23:54,593 - INFO - Batch 12 completed | Total records sent: 60000
+2026-09-17 05:23:55,983 - INFO - Batch 13 fetched: 5000 records
+2026-09-17 05:23:58,115 - INFO - Batch 13 completed | Total records sent: 65000
+2026-09-17 05:23:59,720 - INFO - Batch 14 fetched: 5000 records
+2026-09-17 05:24:01,800 - INFO - Batch 14 completed | Total records sent: 70000
+2026-09-17 05:24:03,480 - INFO - Batch 15 fetched: 5000 records
+2026-09-17 05:24:05,635 - INFO - Batch 15 completed | Total records sent: 75000
+2026-09-17 05:24:06,266 - INFO - Batch 16 fetched: 5000 records
+2026-09-17 05:24:08,376 - INFO - Batch 16 completed | Total records sent: 80000
+2026-09-17 05:24:09,967 - INFO - Batch 17 fetched: 5000 records
+2026-09-17 05:24:12,082 - INFO - Batch 17 completed | Total records sent: 85000
+2026-09-17 05:24:13,515 - INFO - Batch 18 fetched: 5000 records
+2026-09-17 05:24:15,614 - INFO - Batch 18 completed | Total records sent: 90000
+2026-09-17 05:24:17,225 - INFO - Batch 19 fetched: 5000 records
+2026-09-17 05:24:19,269 - INFO - Batch 19 completed | Total records sent: 95000
+2026-09-17 05:24:21,011 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-09-17 05:24:21,012 - INFO - <KafkaTCPTransport [::1:9092<-52124]>: Closing transport
+2026-09-17 05:24:21,012 - INFO - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 05:24:21,013 - INFO - Stopping metadata refresh loop
+2026-09-17 05:28:48,279 - INFO - Attempting bootstrap to bootstrap-0 at localhost:9092 (rack None)
+2026-09-17 05:28:48,279 - INFO - Initializing connection for node_id bootstrap-0 at localhost:9092 (rack=None)
+2026-09-17 05:28:48,290 - INFO - <KafkaTCPTransport [::1:9092<-59719]>: connected to <socket.socket fd=840, family=23, type=1, proto=0, laddr=('::1', 59719, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 05:28:48,302 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-59719] broker_version=unknown (initializing)>: Broker version identified as 4.0
+2026-09-17 05:28:48,303 - INFO - <KafkaConnection node_id=bootstrap-0 host=[::1:9092<-59719] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 05:28:48,308 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 05:28:48,308 - INFO - Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-09-17 05:28:48,308 - INFO - Closing bootstrap connection bootstrap-0
+2026-09-17 05:28:48,308 - INFO - <KafkaTCPTransport [::1:9092<-59719]>: Closing transport
+2026-09-17 05:28:48,309 - INFO - <KafkaConnection node_id=bootstrap-0 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 05:28:48,309 - INFO - Starting metadata refresh loop
+2026-09-17 05:28:48,309 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-09-17 05:28:48,310 - INFO - ProducerId set to -1 with epoch -1
+2026-09-17 05:28:48,310 - INFO - Initializing connection for node_id 1 at localhost:9092 (rack=None)
+2026-09-17 05:28:48,311 - INFO - ===================================
+2026-09-17 05:28:48,311 - INFO - ALLERGY PRODUCER STARTED
+2026-09-17 05:28:48,311 - INFO - ===================================
+2026-09-17 05:28:48,311 - INFO - <KafkaTCPTransport [::1:9092<-59720]>: connected to <socket.socket fd=884, family=23, type=1, proto=0, laddr=('::1', 59720, 0, 0), raddr=('::1', 9092, 0, 0)>
+2026-09-17 05:28:48,316 - INFO - <KafkaConnection node_id=1 host=[::1:9092<-59720] broker_version=(4, 0) (connected)>: Connected
+2026-09-17 05:28:48,321 - INFO - ProducerId set to 8 with epoch 0
+2026-09-17 05:28:50,205 - INFO - Connected to PostgreSQL
+2026-09-17 05:28:50,651 - INFO - Started reading allergies in batches of 5000
+2026-09-17 05:28:53,097 - INFO - Batch 1 fetched: 5000 records
+2026-09-17 05:28:53,101 - INFO - Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-09-17 05:28:55,012 - INFO - Batch 1 completed | Total records sent: 5000
+2026-09-17 05:28:57,092 - INFO - Batch 2 fetched: 5000 records
+2026-09-17 05:28:59,054 - INFO - Batch 2 completed | Total records sent: 10000
+2026-09-17 05:29:00,843 - INFO - Batch 3 fetched: 5000 records
+2026-09-17 05:29:02,927 - INFO - Batch 3 completed | Total records sent: 15000
+2026-09-17 05:29:04,844 - INFO - Batch 4 fetched: 5000 records
+2026-09-17 05:29:06,910 - INFO - Batch 4 completed | Total records sent: 20000
+2026-09-17 05:29:08,692 - INFO - Batch 5 fetched: 5000 records
+2026-09-17 05:29:10,663 - INFO - Batch 5 completed | Total records sent: 25000
+2026-09-17 05:29:12,105 - INFO - Batch 6 fetched: 5000 records
+2026-09-17 05:29:14,216 - INFO - Batch 6 completed | Total records sent: 30000
+2026-09-17 05:29:15,741 - INFO - Batch 7 fetched: 5000 records
+2026-09-17 05:29:17,812 - INFO - Batch 7 completed | Total records sent: 35000
+2026-09-17 05:29:19,121 - INFO - Batch 8 fetched: 5000 records
+2026-09-17 05:29:21,242 - INFO - Batch 8 completed | Total records sent: 40000
+2026-09-17 05:29:22,620 - INFO - Batch 9 fetched: 5000 records
+2026-09-17 05:29:24,660 - INFO - Batch 9 completed | Total records sent: 45000
+2026-09-17 05:29:25,995 - INFO - Batch 10 fetched: 5000 records
+2026-09-17 05:29:28,053 - INFO - Batch 10 completed | Total records sent: 50000
+2026-09-17 05:29:29,198 - INFO - Batch 11 fetched: 5000 records
+2026-09-17 05:29:31,198 - INFO - Batch 11 completed | Total records sent: 55000
+2026-09-17 05:29:32,487 - INFO - Batch 12 fetched: 5000 records
+2026-09-17 05:29:34,753 - INFO - Batch 12 completed | Total records sent: 60000
+2026-09-17 05:29:35,986 - INFO - Batch 13 fetched: 5000 records
+2026-09-17 05:29:38,128 - INFO - Batch 13 completed | Total records sent: 65000
+2026-09-17 05:29:39,694 - INFO - Batch 14 fetched: 5000 records
+2026-09-17 05:29:41,763 - INFO - Batch 14 completed | Total records sent: 70000
+2026-09-17 05:29:42,563 - INFO - Batch 15 fetched: 5000 records
+2026-09-17 05:29:44,730 - INFO - Batch 15 completed | Total records sent: 75000
+2026-09-17 05:29:45,735 - INFO - Batch 16 fetched: 5000 records
+2026-09-17 05:29:47,852 - INFO - Batch 16 completed | Total records sent: 80000
+2026-09-17 05:29:48,987 - INFO - Batch 17 fetched: 5000 records
+2026-09-17 05:29:51,126 - INFO - Batch 17 completed | Total records sent: 85000
+2026-09-17 05:29:52,956 - INFO - Batch 18 fetched: 5000 records
+2026-09-17 05:29:55,058 - INFO - Batch 18 completed | Total records sent: 90000
+2026-09-17 05:29:56,618 - INFO - Batch 19 fetched: 5000 records
+2026-09-17 05:29:58,683 - INFO - Batch 19 completed | Total records sent: 95000
+2026-09-17 05:30:00,228 - INFO - Batch 20 fetched: 5000 records
+2026-09-17 05:30:02,201 - INFO - Batch 20 completed | Total records sent: 100000
+2026-09-17 05:30:03,338 - INFO - Batch 21 fetched: 5000 records
+2026-09-17 05:30:05,448 - INFO - Batch 21 completed | Total records sent: 105000
+2026-09-17 05:30:07,114 - INFO - Batch 22 fetched: 5000 records
+2026-09-17 05:30:09,201 - INFO - Batch 22 completed | Total records sent: 110000
+2026-09-17 05:30:10,600 - INFO - Batch 23 fetched: 5000 records
+2026-09-17 05:30:12,492 - INFO - Batch 23 completed | Total records sent: 115000
+2026-09-17 05:30:13,500 - INFO - Batch 24 fetched: 5000 records
+2026-09-17 05:30:15,668 - INFO - Batch 24 completed | Total records sent: 120000
+2026-09-17 05:30:16,985 - INFO - Batch 25 fetched: 5000 records
+2026-09-17 05:30:19,082 - INFO - Batch 25 completed | Total records sent: 125000
+2026-09-17 05:30:20,483 - INFO - Batch 26 fetched: 5000 records
+2026-09-17 05:30:22,532 - INFO - Batch 26 completed | Total records sent: 130000
+2026-09-17 05:30:23,990 - INFO - Batch 27 fetched: 5000 records
+2026-09-17 05:30:26,137 - INFO - Batch 27 completed | Total records sent: 135000
+2026-09-17 05:30:27,507 - INFO - Batch 28 fetched: 5000 records
+2026-09-17 05:30:29,492 - INFO - Batch 28 completed | Total records sent: 140000
+2026-09-17 05:30:30,620 - INFO - Batch 29 fetched: 5000 records
+2026-09-17 05:30:32,700 - INFO - Batch 29 completed | Total records sent: 145000
+2026-09-17 05:30:34,493 - INFO - Batch 30 fetched: 5000 records
+2026-09-17 05:30:36,589 - INFO - Batch 30 completed | Total records sent: 150000
+2026-09-17 05:30:37,784 - INFO - Batch 31 fetched: 5000 records
+2026-09-17 05:30:39,923 - INFO - Batch 31 completed | Total records sent: 155000
+2026-09-17 05:30:41,396 - INFO - Batch 32 fetched: 5000 records
+2026-09-17 05:30:43,578 - INFO - Batch 32 completed | Total records sent: 160000
+2026-09-17 05:30:44,627 - INFO - Batch 33 fetched: 5000 records
+2026-09-17 05:30:46,759 - INFO - Batch 33 completed | Total records sent: 165000
+2026-09-17 05:30:48,093 - INFO - Batch 34 fetched: 5000 records
+2026-09-17 05:30:50,233 - INFO - Batch 34 completed | Total records sent: 170000
+2026-09-17 05:30:51,995 - INFO - Batch 35 fetched: 5000 records
+2026-09-17 05:30:54,124 - INFO - Batch 35 completed | Total records sent: 175000
+2026-09-17 05:30:56,367 - INFO - Batch 36 fetched: 5000 records
+2026-09-17 05:30:58,404 - INFO - Batch 36 completed | Total records sent: 180000
+2026-09-17 05:30:59,900 - INFO - Batch 37 fetched: 5000 records
+2026-09-17 05:31:02,022 - INFO - Batch 37 completed | Total records sent: 185000
+2026-09-17 05:31:03,392 - INFO - Batch 38 fetched: 5000 records
+2026-09-17 05:31:05,557 - INFO - Batch 38 completed | Total records sent: 190000
+2026-09-17 05:31:07,128 - INFO - Batch 39 fetched: 5000 records
+2026-09-17 05:31:09,216 - INFO - Batch 39 completed | Total records sent: 195000
+2026-09-17 05:31:10,663 - INFO - Batch 40 fetched: 5000 records
+2026-09-17 05:31:12,755 - INFO - Batch 40 completed | Total records sent: 200000
+2026-09-17 05:31:14,444 - INFO - Batch 41 fetched: 5000 records
+2026-09-17 05:31:16,507 - INFO - Batch 41 completed | Total records sent: 205000
+2026-09-17 05:31:17,699 - INFO - Batch 42 fetched: 5000 records
+2026-09-17 05:31:19,769 - INFO - Batch 42 completed | Total records sent: 210000
+2026-09-17 05:31:21,387 - INFO - Batch 43 fetched: 5000 records
+2026-09-17 05:31:23,471 - INFO - Batch 43 completed | Total records sent: 215000
+2026-09-17 05:31:24,438 - INFO - Batch 44 fetched: 964 records
+2026-09-17 05:31:24,885 - INFO - Batch 44 completed | Total records sent: 215964
+2026-09-17 05:31:25,126 - INFO - ALL ALLERGY RECORDS PROCESSED
+2026-09-17 05:31:25,126 - INFO - Total allergy records sent: 215964
+2026-09-17 05:31:25,518 - INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-09-17 05:31:25,519 - INFO - <KafkaTCPTransport [::1:9092<-59720]>: Closing transport
+2026-09-17 05:31:25,520 - INFO - <KafkaConnection node_id=1 broker_version=(4, 0) (disconnected)>: Connection closed
+2026-09-17 05:31:25,520 - INFO - Stopping metadata refresh loop
