@@ -1,4 +1,0 @@
-v1
-{"path":"file:///C:/Users/jagdi/OneDrive/Documents/Desktop/NexuxHealth/kafka/parquet_data/allergies/part-00000-fa7a3233-66f6-4026-a2a6-da0d99994607-c000.snappy.parquet","size":4899685,"isDir":false,"modificationTime":1789626786201,"blockReplication":1,"blockSize":33554432,"action":"add"}
-{"path":"file:///C:/Users/jagdi/OneDrive/Documents/Desktop/NexuxHealth/kafka/parquet_data/allergies/part-00001-b50ff69c-47a4-469f-841b-fc33c5e34752-c000.snappy.parquet","size":4900243,"isDir":false,"modificationTime":1789626786317,"blockReplication":1,"blockSize":33554432,"action":"add"}
-{"path":"file:///C:/Users/jagdi/OneDrive/Documents/Desktop/NexuxHealth/kafka/parquet_data/allergies/part-00002-98805a2f-be47-49b0-8ca3-2487ee45f55a-c000.snappy.parquet","size":4938419,"isDir":false,"modificationTime":1789626786040,"blockReplication":1,"blockSize":33554432,"action":"add"}
