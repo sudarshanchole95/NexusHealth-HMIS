@@ -1,50 +1,71 @@
-# NexusHealth-HMIS
+# 🏥 NexusHealth-HMIS
 
-**Nexus Healthcare** is an end-to-end healthcare data engineering and analytics pipeline designed to extract operational data from PostgreSQL, stream it through Apache Kafka, process it with PySpark and Parquet, transform it in Databricks using the **Medallion Architecture (Bronze, Silver, Gold)** with **SCD Type 2** history tracking, and serve business-ready insights in **Tableau** (`Nexus Healthcare Insights`).
+**Nexus Healthcare** is an end-to-end healthcare data engineering and analytics pipeline designed to:
 
----
-
-## Problem Statement
-
-1. **Protecting Operational Workloads:** Raw healthcare data (patients, encounters, conditions, medications, allergies) lives in an operational PostgreSQL database. Running heavy analytical queries directly against it degrades application performance.
-2. **Data Quality & Historical Tracking:** Raw operational records contain duplicates, nulls, inconsistent formatting, and changing patient attributes. Analytics requires clean, standardized datasets and historical tracking before reporting.
-
-This pipeline decouples analytics from the source system so hospital managers can track KPIs like total patients, active patients, top clinical conditions, encounter trends, and patient distribution by state directly in Tableau.
+- **Extract** operational data from PostgreSQL
+- **Stream** it through Apache Kafka
+- **Process** it with PySpark and Parquet
+- **Transform** it in Databricks using the **Medallion Architecture (Bronze, Silver, Gold)** with **SCD Type 2** history tracking
+- **Serve** business-ready insights in **Tableau** (`Nexus Healthcare Insights`)
 
 ---
 
-## Architecture & Data Flow
+## 📑 Table of Contents
 
-```text
-PostgreSQL (Amazon RDS) + Streamlit UI
-        │
-        ▼
-Python Kafka Producers (5 topics × 3 partitions)
-        │
-        ▼
-Apache Kafka (patients, encounters, conditions, medications, allergies)
-        │
-        ▼
-PySpark Batch Consumer
-        │
-        ▼
-Parquet Files (Columnar Intermediate Storage)
-        │
-        ▼
-Databricks Unity Catalog Volume
-        │
-        ├── Bronze Layer (Raw ingestion, JSON parsing, audit metadata)
-        ├── Silver Layer (Cleaning, deduplication, standardization, type casting)
-        ├── SCD Type 2 (Historical patient attribute tracking)
-        └── Gold Layer (7 business-ready aggregated Delta tables)
-                │
-                ▼
-         Coalesced CSV Exports
-                │
-                ▼
-    Tableau ("Nexus Healthcare Insights" Dashboard)
+- [Problem Statement](#-problem-statement)
+- [Architecture & Data Flow](#-architecture--data-flow)
+- [Tech Stack](#-tech-stack)
+- [Repository Structure](#-repository-structure)
+- [Pipeline Breakdown](#-pipeline-breakdown)
+- [Configuration & Getting Started](#-configuration--getting-started)
+- [Author](#-author)
 
-## Tech Stack
+---
+
+## 🎯 Problem Statement
+
+| # | Challenge | Description |
+| :-: | :--- | :--- |
+| 1 | **Protecting Operational Workloads** | Raw healthcare data (patients, encounters, conditions, medications, allergies) lives in an operational PostgreSQL database. Running heavy analytical queries directly against it degrades application performance. |
+| 2 | **Data Quality & Historical Tracking** | Raw operational records contain duplicates, nulls, inconsistent formatting, and changing patient attributes. Analytics requires clean, standardized datasets and historical tracking before reporting. |
+
+**Solution:** This pipeline decouples analytics from the source system so hospital managers can track the following KPIs directly in Tableau:
+
+- Total patients
+- Active patients
+- Top clinical conditions
+- Encounter trends
+- Patient distribution by state
+
+---
+
+## 🏗 Architecture & Data Flow
+
+```mermaid
+flowchart TD
+    A["PostgreSQL (Amazon RDS) + Streamlit UI"] --> B["Python Kafka Producers<br/>(5 topics × 3 partitions)"]
+    B --> C["Apache Kafka<br/>(patients, encounters, conditions, medications, allergies)"]
+    C --> D["PySpark Batch Consumer"]
+    D --> E["Parquet Files<br/>(Columnar Intermediate Storage)"]
+    E --> F["Databricks Unity Catalog Volume"]
+    F --> G
+
+    subgraph DBX["Databricks Medallion Architecture"]
+        direction TB
+        G["Bronze Layer<br/>Raw ingestion, JSON parsing, audit metadata"]
+        H["Silver Layer<br/>Cleaning, deduplication, standardization, type casting"]
+        I["SCD Type 2<br/>Historical patient attribute tracking"]
+        J["Gold Layer<br/>7 business-ready aggregated Delta tables"]
+        G --> H --> I --> J
+    end
+
+    J --> K["Coalesced CSV Exports"]
+    K --> L["Tableau<br/>Nexus Healthcare Insights Dashboard"]
+```
+
+---
+
+## 🛠 Tech Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
@@ -56,7 +77,7 @@ Databricks Unity Catalog Volume
 
 ---
 
-## Repository Structure
+## 📂 Repository Structure
 
 ```text
 NexusHealth-HMIS/
@@ -78,74 +99,106 @@ NexusHealth-HMIS/
 │   ├── 02_silver.py              # Cleaning, dedupe, quarantine, SCD2 -> Silver Delta
 │   └── 03_gold_export.py         # 7 Gold analytics tables + Tableau CSV export
 └── .gitignore                    # Excludes config*, credentials, and generated artifacts
+```
 
-## Pipeline Breakdown
+---
+
+## ⚙ Pipeline Breakdown
 
 ### 1. Source & Kafka Ingestion
-* **Operational Database:** Healthcare entities are stored in Amazon RDS PostgreSQL, with a Streamlit app (`Ui/Person.py`) for inserting new patient-related records.
-* **Kafka Topics:** Five decoupled topics—`patients`, `encounters`, `conditions`, `medications`, and `allergies`—each configured with **3 partitions** to support parallel consumption.
-* **Producers:** Python producers read records from PostgreSQL and publish JSON payloads to Kafka (`patient_producer.py` tracks incremental updates via checkpoints; `medication_producer.py` streams batches of 5,000 rows).
+
+| Component | Details |
+| :--- | :--- |
+| **Operational Database** | Healthcare entities are stored in Amazon RDS PostgreSQL, with a Streamlit app (`Ui/Person.py`) for inserting new patient-related records. |
+| **Kafka Topics** | Five decoupled topics (`patients`, `encounters`, `conditions`, `medications`, and `allergies`), each configured with **3 partitions** to support parallel consumption. |
+| **Producers** | Python producers read records from PostgreSQL and publish JSON payloads to Kafka. `patient_producer.py` tracks incremental updates via checkpoints; `medication_producer.py` streams batches of 5,000 rows. |
 
 ### 2. Kafka to Parquet (`kafka/spark_consumer.py`)
-* Reads from `earliest` to `latest` offsets across all five Kafka topics in batch mode using PySpark.
-* Casts Kafka binary `key` and `value` columns to strings while preserving `topic`, `partition`, `offset`, and `timestamp`.
-* Writes columnar **Parquet** output per topic for upload into a Databricks Unity Catalog Volume.
+
+- Reads from `earliest` to `latest` offsets across all five Kafka topics in batch mode using PySpark.
+- Casts Kafka binary `key` and `value` columns to strings while preserving `topic`, `partition`, `offset`, and `timestamp`.
+- Writes columnar **Parquet** output per topic for upload into a Databricks Unity Catalog Volume.
 
 ### 3. Databricks Medallion Architecture
-* **Bronze Layer (`01_bronze.py`) — *"What came in"***
-  * Reads Parquet files from the Databricks Volume with minimal transformation.
-  * Parses embedded JSON payloads using explicit schemas and adds audit columns (`_ingested_at`, `_source_file`).
-  * Persists Bronze Delta tables for replayability and debugging.
-* **Silver Layer (`02_silver.py`) — *"Cleaned data"***
-  * Casts data types, standardizes strings/timestamps, handles nulls, and quarantines malformed UUIDs.
-  * Deduplicates records using deterministic keys and `ROW_NUMBER()` windows.
-  * Applies `MERGE` upserts and **SCD Type 2** tracking to preserve patient attribute history.
-* **Gold Layer (`03_gold_export.py`) — *"What the business wants to see"***
-  * Produces **7 aggregated Delta tables** for reporting (including *KPI Summary*, *Patient Status*, *Top 10 Conditions*, *Encounters Over Time*, *Patients by State*, encounter-class spend metrics, and length-of-stay / 30-day readmission metrics).
-  * Exports each Gold table as a coalesced CSV with headers to a target Volume path for Tableau.
+
+#### 🥉 Bronze Layer (`01_bronze.py`): *"What came in"*
+
+- Reads Parquet files from the Databricks Volume with minimal transformation.
+- Parses embedded JSON payloads using explicit schemas and adds audit columns (`_ingested_at`, `_source_file`).
+- Persists Bronze Delta tables for replayability and debugging.
+
+#### 🥈 Silver Layer (`02_silver.py`): *"Cleaned data"*
+
+- Casts data types, standardizes strings/timestamps, handles nulls, and quarantines malformed UUIDs.
+- Deduplicates records using deterministic keys and `ROW_NUMBER()` windows.
+- Applies `MERGE` upserts and **SCD Type 2** tracking to preserve patient attribute history.
+
+#### 🥇 Gold Layer (`03_gold_export.py`): *"What the business wants to see"*
+
+Produces **7 aggregated Delta tables** for reporting:
+
+| # | Gold Table / Metric Set |
+| :-: | :--- |
+| 1 | KPI Summary |
+| 2 | Patient Status |
+| 3 | Top 10 Conditions |
+| 4 | Encounters Over Time |
+| 5 | Patients by State |
+| 6 | Encounter-class spend metrics |
+| 7 | Length-of-stay / 30-day readmission metrics |
+
+Each Gold table is exported as a coalesced CSV with headers to a target Volume path for Tableau.
 
 ---
 
-## Configuration & Getting Started
+## 🚀 Configuration & Getting Started
 
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/sudarshanchole95/NexusHealth-HMIS.git](https://github.com/sudarshanchole95/NexusHealth-HMIS.git)
-   cd NexusHealth-HMIS
-   ```
+### Step 1: Clone the repository
 
-2. **Configure local Kafka & PostgreSQL credentials**
-   Create your local `kafka/config.py` (ignored by Git) with your Kafka broker and topic settings:
-   ```python
-   KAFKA_CONFIG = {"bootstrap_servers": "localhost:9092"}
-   TOPICS = {
-       "patients": "patients",
-       "encounters": "encounters",
-       "conditions": "conditions",
-       "medications": "medications",
-       "allergies": "allergies",
-   }
-   PRODUCER_CONFIG = {"acks": "all", "retries": 3}
-   ```
+```bash
+git clone https://github.com/sudarshanchole95/NexusHealth-HMIS.git
+cd NexusHealth-HMIS
+```
 
-3. **Run Kafka Producers & PySpark Consumer**
-   ```bash
-   python kafka/producers/patient_producer.py
-   python kafka/producers/medication_producer.py
-   # Run remaining entity producers as needed
-   python kafka/spark_consumer.py
-   ```
+### Step 2: Configure local Kafka & PostgreSQL credentials
 
-4. **Upload Parquet files & Run Databricks Pipeline**
-   * Upload generated Parquet folders to your Unity Catalog Volume (e.g., `/Volumes/<catalog>/<schema>/<volume>/`).
-   * Run `01_bronze.py` → `02_silver.py` → `03_gold_export.py` in Databricks (configured via widgets for catalog, schemas, and Volume paths).
+Create your local `kafka/config.py` (ignored by Git) with your Kafka broker and topic settings:
 
-5. **Refresh Tableau**
-   * Connect **Tableau** to the 7 exported CSVs from the Gold export Volume to load the **Nexus Healthcare Insights** dashboard.
+```python
+KAFKA_CONFIG = {"bootstrap_servers": "localhost:9092"}
+TOPICS = {
+    "patients": "patients",
+    "encounters": "encounters",
+    "conditions": "conditions",
+    "medications": "medications",
+    "allergies": "allergies",
+}
+PRODUCER_CONFIG = {"acks": "all", "retries": 3}
+```
+
+### Step 3: Run Kafka Producers & PySpark Consumer
+
+```bash
+python kafka/producers/patient_producer.py
+python kafka/producers/medication_producer.py
+# Run remaining entity producers as needed
+python kafka/spark_consumer.py
+```
+
+### Step 4: Upload Parquet files & run the Databricks pipeline
+
+1. Upload generated Parquet folders to your Unity Catalog Volume (e.g., `/Volumes/<catalog>/<schema>/<volume>/`).
+2. Run the notebooks in Databricks, configured via widgets for catalog, schemas, and Volume paths:
+
+   `01_bronze.py` → `02_silver.py` → `03_gold_export.py`
+
+### Step 5: Refresh Tableau
+
+Connect **Tableau** to the 7 exported CSVs from the Gold export Volume to load the **Nexus Healthcare Insights** dashboard.
 
 ---
 
-## Author
+## 👤 Author
 
-**Sudarshan Dilip Chole**  
+**Sudarshan Dilip Chole**
 GitHub: [@sudarshanchole95](https://github.com/sudarshanchole95)
